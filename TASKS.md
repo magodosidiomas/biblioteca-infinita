@@ -22,7 +22,7 @@
 - [x] **Persistência Canônica de Idiomas (Admin ➔ Disco/`languages.ts`):**
   - Endpoints `/api/save-languages` e `/api/get-languages` criados em [`app/vite-admin-plugin.ts`](app/vite-admin-plugin.ts).
   - Toggles e adições no painel Admin salvam diretamente no arquivo [`app/src/constants/languages.ts`](app/src/constants/languages.ts), eliminando o descompasso entre browsers e garantindo que o build de produção espelhe exatamente o que o admin configurou.
-  - Idiomas ativos padronizados no disco para os 4 idiomas com catálogo verificado: **Inglês, Alemão, Francês e Italiano**. Demais idiomas (Espanhol, Japonês, etc.) definidos como `active: false` até o povoamento de canais.
+  - Idiomas ativos padronizados no disco para os 5 idiomas com catálogo verificado: **Inglês, Alemão, Francês, Italiano e Russo**. Demais idiomas (Espanhol, Japonês, etc.) definidos como `active: false` até o povoamento de canais.
   - Fallback automático: se um idioma for desativado, o front-end migra automaticamente para o primeiro idioma ativo.
 - [x] **Aba `Pronúncia` (Subheaders `Vídeos` e `Guias & Recursos` + Thumbs 16:9):** [`PronunciaVideoCard.tsx`](app/src/components/PronunciaVideoCard.tsx) + [`App.tsx`](app/src/App.tsx) aprovados via [`previews/preview-pronuncia-recursos.html`](previews/preview-pronuncia-recursos.html) — divide a aba em dois subheaders (`Vídeos` com thumbnail 16:9 do YouTube, nome do canal, título e descrição; `Guias & Recursos` para artigos, sites e aplicativos), com filtros rápidos `Vídeos`, `Artigos`, `Sites`, `Apps` na [`FilterBar.tsx`](app/src/components/FilterBar.tsx) e suporte completo no Admin para salvar vídeos individuais do YouTube sem convertê-los para canal quando a categoria é `Pronúncia`.
 - [x] **Smart Auto-Hide Unificado & Bottom Sheet de Categorias no Mobile:**
@@ -47,8 +47,8 @@
 - [x] **Deploy de Produção no Cloudflare Pages:**
   - Build validado com zero erros e publicado no domínio canônico de produção:
     - **URL Produção:** `https://biblioteca-infinita.pages.dev`
-    - **Última Versão Imutável:** `https://c1b15f57.biblioteca-infinita.pages.dev`
-    - **Versões Anteriores:** `https://85e3a849.biblioteca-infinita.pages.dev`, `https://da37ef6f.biblioteca-infinita.pages.dev`
+    - **Última Versão Imutável:** `https://8e642e81.biblioteca-infinita.pages.dev`
+    - **Versões Anteriores:** `https://c1b15f57.biblioteca-infinita.pages.dev`, `https://85e3a849.biblioteca-infinita.pages.dev`, `https://da37ef6f.biblioteca-infinita.pages.dev`
 - [x] **Deploy de Staging no Cloudflare Pages:**
   - Publicado na branch `staging`:
     - **URL Staging:** `https://staging.biblioteca-infinita.pages.dev`
@@ -88,6 +88,10 @@
     - *Negócios & Marketing:* MiK Cosentino.
     - *Jornalismo & Entrevistas:* Mia Ceran.
   - Metadados oficiais verbatim extraídos do YouTube (zero AI slop nas descrições), avatares em alta resolução, detecção real de legendas CC e taxonomia 100% atômica sem conectivos. Sincronização ponta a ponta em `content.json`, `channels.ts` e `channels.json`.
+- [x] **Ingestão Curada do Catálogo de Russo (`YouTube`: 36 canais) & Ativação do Idioma:**
+  - Idioma `russian` ativado em [`languages.ts`](app/src/constants/languages.ts) (`active: true`).
+  - Restaurados e filtrados 13 canais verificados do backup histórico + adicionados 18 novos canais nativos e de *comprehensible input* (total de 36 canais na aba `YouTube`), cobrindo Ciência, História, Tecnologia, Documentários, Entrevistas, Gastronomia, Games, Vlogs e `Materiais Adaptados` (`Easy Russian`, `Tania Klimova - Russian Podcast`, `Comprehensible Russian`, `Sergey Storyteller`, `Inhale Russian`).
+  - Metadados oficiais verbatim e avatares extraídos do YouTube, tags 100% canônicas e sincronização completa em `content.json`, `channels.ts` e `channels.json`.
 
 ---
 

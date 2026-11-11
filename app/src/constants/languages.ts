@@ -36,35 +36,180 @@ export const PRESET_CATALOG: PresetCatalogItem[] = [
 ];
 
 export const INITIAL_LANGS: LanguageItem[] = [
-  { id: "english", name: "Inglês", flag: "🇺🇸", active: true },
-  { id: "german", name: "Alemão", flag: "🇩🇪", active: true },
-  { id: "french", name: "Francês", flag: "🇫🇷", active: true },
-  { id: "italian", name: "Italiano", flag: "🇮🇹", active: true },
-  { id: "spanish", name: "Espanhol", flag: "🇪🇸", active: false },
-  { id: "japanese", name: "Japonês", flag: "🇯🇵", active: false },
-  { id: "portuguese", name: "Português", flag: "🇧🇷", active: false },
-  { id: "russian", name: "Russo", flag: "🇷🇺", active: false },
-  { id: "polish", name: "Polonês", flag: "🇵🇱", active: false },
-  { id: "ukrainian", name: "Ucraniano", flag: "🇺🇦", active: false },
-  { id: "arabic", name: "Árabe", flag: "🇸🇦", active: false },
-  { id: "latin", name: "Latim", flag: "🏛️", active: false },
-  { id: "korean", name: "Coreano", flag: "🇰🇷", active: false },
-  { id: "chinese", name: "Mandarim", flag: "🇨🇳", active: false },
-  { id: "dutch", name: "Holandês", flag: "🇳🇱", active: false },
-  { id: "swedish", name: "Sueco", flag: "🇸🇪", active: false },
-  { id: "norwegian", name: "Norueguês", flag: "🇳🇴", active: false },
-  { id: "danish", name: "Dinamarquês", flag: "🇩🇰", active: false },
-  { id: "finnish", name: "Finlandês", flag: "🇫🇮", active: false },
-  { id: "turkish", name: "Turco", flag: "🇹🇷", active: false },
-  { id: "greek", name: "Grego", flag: "🇬🇷", active: false },
-  { id: "hebrew", name: "Hebraico", flag: "🇮🇱", active: false },
-  { id: "hindi", name: "Hindi", flag: "🇮🇳", active: false },
-  { id: "vietnamese", name: "Vietnamita", flag: "🇻🇳", active: false },
-  { id: "thai", name: "Tailandês", flag: "🇹🇭", active: false },
-  { id: "indonesian", name: "Indonésio", flag: "🇮🇩", active: false },
-  { id: "czech", name: "Tcheco", flag: "🇨🇿", active: false },
-  { id: "hungarian", name: "Húngaro", flag: "🇭🇺", active: false },
-  { id: "romanian", name: "Romeno", flag: "🇷🇴", active: false }
+  {
+    "id": "english",
+    "name": "Inglês",
+    "flag": "🇺🇸",
+    "active": true
+  },
+  {
+    "id": "german",
+    "name": "Alemão",
+    "flag": "🇩🇪",
+    "active": true
+  },
+  {
+    "id": "french",
+    "name": "Francês",
+    "flag": "🇫🇷",
+    "active": true
+  },
+  {
+    "id": "italian",
+    "name": "Italiano",
+    "flag": "🇮🇹",
+    "active": true
+  },
+  {
+    "id": "spanish",
+    "name": "Espanhol",
+    "flag": "🇪🇸",
+    "active": false
+  },
+  {
+    "id": "japanese",
+    "name": "Japonês",
+    "flag": "🇯🇵",
+    "active": false
+  },
+  {
+    "id": "portuguese",
+    "name": "Português",
+    "flag": "🇧🇷",
+    "active": false
+  },
+  {
+    "id": "russian",
+    "name": "Russo",
+    "flag": "🇷🇺",
+    "active": true
+  },
+  {
+    "id": "polish",
+    "name": "Polonês",
+    "flag": "🇵🇱",
+    "active": false
+  },
+  {
+    "id": "ukrainian",
+    "name": "Ucraniano",
+    "flag": "🇺🇦",
+    "active": false
+  },
+  {
+    "id": "arabic",
+    "name": "Árabe",
+    "flag": "🇸🇦",
+    "active": false
+  },
+  {
+    "id": "latin",
+    "name": "Latim",
+    "flag": "🏛️",
+    "active": false
+  },
+  {
+    "id": "korean",
+    "name": "Coreano",
+    "flag": "🇰🇷",
+    "active": false
+  },
+  {
+    "id": "chinese",
+    "name": "Mandarim",
+    "flag": "🇨🇳",
+    "active": false
+  },
+  {
+    "id": "dutch",
+    "name": "Holandês",
+    "flag": "🇳🇱",
+    "active": false
+  },
+  {
+    "id": "swedish",
+    "name": "Sueco",
+    "flag": "🇸🇪",
+    "active": false
+  },
+  {
+    "id": "norwegian",
+    "name": "Norueguês",
+    "flag": "🇳🇴",
+    "active": false
+  },
+  {
+    "id": "danish",
+    "name": "Dinamarquês",
+    "flag": "🇩🇰",
+    "active": false
+  },
+  {
+    "id": "finnish",
+    "name": "Finlandês",
+    "flag": "🇫🇮",
+    "active": false
+  },
+  {
+    "id": "turkish",
+    "name": "Turco",
+    "flag": "🇹🇷",
+    "active": false
+  },
+  {
+    "id": "greek",
+    "name": "Grego",
+    "flag": "🇬🇷",
+    "active": false
+  },
+  {
+    "id": "hebrew",
+    "name": "Hebraico",
+    "flag": "🇮🇱",
+    "active": false
+  },
+  {
+    "id": "hindi",
+    "name": "Hindi",
+    "flag": "🇮🇳",
+    "active": false
+  },
+  {
+    "id": "vietnamese",
+    "name": "Vietnamita",
+    "flag": "🇻🇳",
+    "active": false
+  },
+  {
+    "id": "thai",
+    "name": "Tailandês",
+    "flag": "🇹🇭",
+    "active": false
+  },
+  {
+    "id": "indonesian",
+    "name": "Indonésio",
+    "flag": "🇮🇩",
+    "active": false
+  },
+  {
+    "id": "czech",
+    "name": "Tcheco",
+    "flag": "🇨🇿",
+    "active": false
+  },
+  {
+    "id": "hungarian",
+    "name": "Húngaro",
+    "flag": "🇭🇺",
+    "active": false
+  },
+  {
+    "id": "romanian",
+    "name": "Romeno",
+    "flag": "🇷🇴",
+    "active": false
+  }
 ];
 
 export function mergeWithInitialLangs(saved: LanguageItem[] | null | undefined): LanguageItem[] {

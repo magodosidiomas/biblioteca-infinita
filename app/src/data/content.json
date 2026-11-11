@@ -6557,6 +6557,605 @@
         "platform": null,
         "originalLanguage": null,
         "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_easy_russian",
+        "name": "Easy Russian",
+        "url": "https://www.youtube.com/@EasyRussianVideos",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_mXnZ3g9LeFyD3LUpXX_wXBk2eKmxoWy5HdRTHkTBcoJg=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Easy Russian is a project to help you learn Russian in an authentic and fun way. We interview people in the streets of St. Petersburg, Moscow and other cities in Russia. All our videos have subtitles in Russian and English.\n\nEasy Russian is part of the global project Easy Languages. Our videos are produced regularly with a current schedule of publishing 2 videos per month, so feel free to subscribe to our channel to receive a notification whenever a new video is out.\n\nTo deepen your learning experience with Easy Russian, we invite you to become a member of Easy Russian through Patreon \n👉http://www.patreon.com/easyrussian. As a member you will receive transcripts, video downloads, exercises and other extras twice a month! 😃",
+        "tags": [
+          "Materiais Adaptados",
+          "Entrevistas",
+          "Cultura"
+        ],
+        "beginnerFriendly": true,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas bilíngues",
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_tania_klimova",
+        "name": "Tania Klimova - Russian Podcast",
+        "url": "https://www.youtube.com/@RussianLanguagePodcast",
+        "avatar": "https://yt3.googleusercontent.com/rYOxWSzo-vEsYhm5tblihV-b_3Z6jRm6DjcSiSH8NuZzQFYE-xVGdnX2yy9fxv0jyQgYcPf_=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Русский Подкаст - это сайт для мотивированных и смелых людей, которые изучают русский язык только на русском. Подкасты, статьи и видео каждую неделю. Позитивная мотивация с Татьяной Климовой.\nwww.russianpodcast.eu",
+        "tags": [
+          "Materiais Adaptados",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_arzamas",
+        "name": "Arzamas",
+        "url": "https://www.youtube.com/@Arzamaschannel",
+        "avatar": "https://yt3.googleusercontent.com/dGEYMGLMf13flpN_UKB4OuVPhDmwhoCU-15Pk3nFZYNHpxUMnOi_JwL8R_tb4N9Ihz-3xB1Qqg=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Просветительский проект Arzamas.\nИстория культуры в лекциях, подкастах и текстах.\n\nКанал включен в перечень РКН: https://clck.ru/3FTwkt",
+        "tags": [
+          "História",
+          "Cultura",
+          "Educação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_varlamov",
+        "name": "varlamov",
+        "url": "https://www.youtube.com/@varlamov",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nMah7yP3VsY2niLkXQjc_PXmhlOy6LEFWe1voFpvs9ruA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "От африканской глуши до северных просторов — рассказываю как живут люди в России и мире. Aфганистан и Воркута, московский урбанизм и либерийские людоеды. Подписывайтесь :)\n\nМой канал с путешествиями Varlamov Travel: https://www.youtube.com/@Varlamov.Travel\nEasy Creators — медиа-консалтинг Ильи Варламова и Майи Вольф: https://vrlmv.com/ah2000 \n\nПоддержать канал:\nPatreon (если вы не в России): https://vrlmv.com/4acT9L\nЗакрытый телеграм-канал Varlamov +: https://vrlmv.com/jlnrtz\nДругие способы: https://vrlmv.com/donation\n\nМои авторские путеводители: https://urbantravel.me/\nКамерные путешествия со мной: https://vrlmv.com/x5ijic\n\nПопробуйте мой спешелти кофе 1984 в дрип-пакетах: https://1984.coffee/\n\nРад сотрудничеству, коллаборациям, участию в проектах на ютубе. Предложения отправлять Майе на mayavolf@varlamov.ru\nРеклама: ads@varlamov.me\n\nt.me/varlamov",
+        "tags": [
+          "Documentários",
+          "Viagem",
+          "Geopolítica"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_usachevshow",
+        "name": "Руслан Усачев",
+        "url": "https://www.youtube.com/@usachevshow",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_m1Y1RTVswDXUKHYj8-MQfiES6XxwiKdz485QWB2Vr7hNY=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Руслан Усачев и его канал подарили миру самый объективный новостной дайджест \"UsachevToday\", легендарное тревел-шоу \"Пора Валить\", а еще богатый набор золотого контента от путешествия на Северный Полюс до разоблачения сырков Б.Ю. Александров. \n\nК сожалению, тут все еще незаслуженно мало подписчиков.",
+        "tags": [
+          "Notícias",
+          "Comentários",
+          "Viagem"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_mikitko",
+        "name": "Микитко сын Алексеев",
+        "url": "https://www.youtube.com/@Mikitko",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_mhy4qGhKfGJJok8E0zWxJlMFGnt49msyuUsUm7B69KheE=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Язык, культура, музыка, кино. Прижизненное собрание контента автора и проч. материалы к творческому наследию.",
+        "tags": [
+          "Cultura",
+          "Cinema",
+          "Educação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_slivkishow",
+        "name": "SlivkiShow",
+        "url": "https://www.youtube.com/@SlivkiShow",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_lGWcidKnS6FE1ST__-4dNBvr2qRnnpXssNH8baoH4zaEc=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "SlivkiShow is a place where crazy ideas turn into real experiments.\nWe test the unbelievable, break things (sometimes on purpose), and turn ordinary objects into something unexpected.\nFast, bold, and addictive — curiosity starts here.\nFor business inquiries - slivkivideos@gmail.com",
+        "tags": [
+          "Experimentos",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_chernobaev",
+        "name": "Николай Чернобаев",
+        "url": "https://www.youtube.com/@chernobaev",
+        "avatar": "https://yt3.googleusercontent.com/ps-y73phqFJvtLKMwnmAtfyKtjGB4ikhyJpxnZjD9zal3z5uIYmwkrLGaIalEWX5ESdyuJbpEA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "cтараюсь жить свою лучшую жизнь и вдохновлять на это других\n\nПривет! Меня зовут Коля – я режиссер, автор и предприниматель.\n\nЗдесь я делюсь своими мыслями и опытом пытаясь понять как в современном мире делать меньше, но лучше и жить более счастливой и качественной жизнью не отвлекаясь на лишнее. Также я снимаю подкаст \"Сделано с нуля\", где откровенно беседую о жизни, ремесле и бизнесе с профессионалами своего дела и экспертами, которые сделали себя с нуля. Вы можете нас послушать и чему-то научиться.\n\nПо вопросам сотрудничества: hi@nickchernobaev.com\n\nПодробнее обо мне: http://nickchernobaev.com/\n\n5d406993-f1fe-48ae-bc77-d4d73d7bb5db\n\nРКН: https://www.gosuslugi.ru/snet/67aec9432189cb207b58f2fd",
+        "tags": [
+          "Produtividade",
+          "Cinema"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_dzharakhov",
+        "name": "ДЖАРАХОВ",
+        "url": "https://www.youtube.com/@dzharakhov",
+        "avatar": "https://yt3.googleusercontent.com/T-FHJjMGFJ3yFO1-Xs2ckWc1z2-Nlh1rCX-Ju7JSzwPq1AT7oVQKFszHGl3Xk8ANGY0r1Ms15Q=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Эльдар Джарахов – музыкант, автор песен, основатель КЛИККЛАК, создатель и ведущий «Подкаста №1».\n\nПо вопросам сотрудничества писать на адрес: reklama@klikklak.tv с пометкой Эльдар\nМой TG-канал: https://t.me/dzharakhov1\n\nРегистрация в перечне РКН: https://goo.su/GtAMl",
+        "tags": [
+          "Entrevistas",
+          "Música",
+          "Humor"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_marina_mogilko",
+        "name": "Marina Mogilko",
+        "url": "https://www.youtube.com/@MarinaMogilko",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_l3qDep-j8ngpFLqTrk-9oie2TMD-2lNFXAr_i5g5Ok_Rs=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "На этом канале - мои беседы с предпринимателями, учеными и инвесторами. Часто это озвучка уже вышедших интервью на моем англоязычном канале Silicon Valley Girl. И периодически так полюбившиеся вам влоги)\n\nВ подкастах говорим о том, как устроены технологии, бизнес и деньги: какие нейросети реально экономят время, как использовать AI для заработка и запуска бизнеса, куда инвестировать и как строить международную карьеру. Каждую неделю (стараюсь не выпадать) — новое интервью или практический разбор.\n\nРеклама и сотрудничество collab@marinamogilko.co\n\nРегистрация в перечне РКН - https://knd.gov.ru/license?id=673c92b41039886b1dfd2ef4&registryType=bloggersPermission\n\n*Instagram является продуктом Meta Inc., компания признана экстремистской и запрещена в России.",
+        "tags": [
+          "Entrevistas",
+          "Tecnologia",
+          "Produtividade"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_watchmojo_ru",
+        "name": "WatchMojo на русском",
+        "url": "https://www.youtube.com/@watchmojonarusskom",
+        "avatar": "https://yt3.googleusercontent.com/C9uYIvt4ngg1ZQCDNUduIcrMoDxj5X8jp3rgp8QfAx_iYEd_5NwkbqE70DYOiTGekj7t4YjP=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Топ-10 видео о Музыке, Телевидении, Фильмах и ВидеоИграх. На нашем канале YouTube мы публикуем новые видео КАЖДЫЙ ДЕНЬ. Подпишись для новых Топ-10 и смотри не отрываясь видео о ПопКультуре, Знаменитостях, Музыке, Телевидении, Фильмах, Видеоиграх, Политике, Новостях, Комиксах и Супергероях. У основного канала WatchMojo 10 тысяч загруженных видео в Топ-10 листах, Историях создания, Биографиях, Советах, Руководствах, Обзорах, Комментариях и прочем. WatchMojo - Ваш надежный проводник в оценке ПопКультуры!",
+        "tags": [
+          "Cinema",
+          "Games",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_thomas_frank",
+        "name": "Томас Франк",
+        "url": "https://www.youtube.com/@%D0%A2%D0%BE%D0%BC%D0%B0%D1%81%D0%A4%D1%80%D0%B0%D0%BD%D0%BA",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_k6zH0McGohPXjxfQJ31KDFlTkB_LvldDp474ph33CnF9Q=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "ПОЛЬЗУЙТЕСЬ ПЛЕЙЛИСТАМИ \nОфициальный русскоязычный канал Томаса Франка\n\nЯ снимаю видео, которые помогут тебе быть более продуктивным в школе, колледже университете и реальной жизни. В роликах я показываю фишки, которые помогут учиться быстрее и легко сдать экзамены, даю советы по борьбе с прокрастинацией, стратегии чтения и конспектирования и делаю многое другое. Вы не докажите, что я не борюсь с медведями в свободное время.\nПодробности: сейчас я выпускаю 3 или 4 ролика в месяц.\nНемного фактов обо мне:\nВозраст: 27\nСпециальность: Управление информационными системами.\nСет-ап для съемок: Canon 80D, Sigma 18-35mm f/1.8 Art lens, Rode NTG4+ микро\nБорода: Потрясная\nЛюбимая игра: DDR\nЛюбимая книга: Автостопом по Галактике\n\nПо вопросам рекламы пишите пожалуйста на почту",
+        "tags": [
+          "Produtividade"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_venya_pak_tv",
+        "name": "ВеняПакTV",
+        "url": "https://www.youtube.com/@VenyaPakTV",
+        "avatar": "https://yt3.googleusercontent.com/1NNoYM5m2kKYp4huyGSLFAi8FyaBHssp4ZS9lQiPzPKeoRC1lEKqZ72pShGCWQlze-Dw3HYwWww=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Обычный наполовину Русский наполовину Кореец, живущий в Лос-Анджелесе. Подписывайтесь, чтобы следить за моей невероятно безумной жизнью, пока я заканчивая университет, вступаю во взрослую Американскую жизнь.",
+        "tags": [
+          "Vlog",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_toples",
+        "name": "ТОПЛЕС",
+        "url": "https://www.youtube.com/@toplesofficial",
+        "avatar": "https://yt3.googleusercontent.com/lfFcIAuoCsKALWp5WC_Qc3IhgkEXWM3QIE2VYBzD7m63mMJ-pMwXX4awMADs6CaS6LHuqboz8Vc=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Люблю жизнь, но больше люблю ее изучать. \nСложные вещи простым языком.\nГлубокий анализ, непривычный ход мысли и противоинтуитивные факты в одной большой логичной истории - это Топлес.\n\nРегистрация в перечне РКН: https://rkn.link/w4X",
+        "tags": [
+          "Ciência",
+          "Curiosidades",
+          "Documentários"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_cosmos_prosto",
+        "name": "Космос Просто",
+        "url": "https://www.youtube.com/@cosmosprosto",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_l_uXpe66xu7B25P6P2-yCDf3SbTu-yi_alNr8QC72wdYFL=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Космос просто — это видео о космосе простым языком. \n\nA+ Включен в перечень персональных страниц: https://www.gosuslugi.ru/snet/675ad936e9320a200a8e8351\n\nИспользую в основном англоязычные источники информации: официальные сайты космических агентств, научные публикации, лекции ученых и известных популяризаторов науки а так же консультируюсь с учеными.\n\nПо вопросам рекламы и сотрудничества prostokosmos@avtormedia.ru\n\nПоддержать проект “Космос просто”:\nhttps://boosty.to/cosmosprosto\n\nПравила общения на канале: запрещены личные оскорбления, разжигание ненависти по любым признакам. Ссылки проходят премодерацию. Только адекватное общение. Комментарии, нарушающие правила, удаляются.\n\n864c6ea5-709b-4fc4-8611-7b938bb80c95",
+        "tags": [
+          "Ciência",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_scione",
+        "name": "SciOne",
+        "url": "https://www.youtube.com/@SciOne",
+        "avatar": "https://yt3.googleusercontent.com/KoKlqUGjb3dbeIysxLN4JX2nd2J1BOPC75g02MIqw6Lecz2cRV_lAqM92snTPPaSMruB-3h5=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Передний край науки и технологий. Нерешенные загадки и важнейшие вопросы жизни, Вселенной и всего такого.\n\n—————\n\n\nПо вопросам рекламы: partners@sci-one.tv",
+        "tags": [
+          "Ciência",
+          "Tecnologia"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_phys_from_pobed",
+        "name": "Физика от Побединского",
+        "url": "https://www.youtube.com/@PhysFromPobed",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kwnlJNlqNK0GK6uLpfTHNmsZJ32xSpIflbCAUI1P7-ej8=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Все самое интересное из мира физики:\n- Природа пространства, времени и гравитации\n- Загадки черных дыр и далеких галактик\n- Школьные вопросы: почему небо голубое и как летает самолет\n- Секреты технологий: 5G, нейросети и квантовые вычисления\n- Просто о сложном: теория струн, квантовая физика и теория относительности\n- Путешествия во времени, антигравитация и прочие невероятные вещи!\n\nПодписывайтесь на канал и ждите новых роликов и ярких открытий!)\n\nПо вопросам сотрудничества: physfrompobed@gmail.com\n\nРегистрация канала: https://clck.ru/3RFved",
+        "tags": [
+          "Ciência",
+          "Educação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_postnauka",
+        "name": "ПостНаука",
+        "url": "https://www.youtube.com/@postnauka",
+        "avatar": "https://yt3.googleusercontent.com/F6nUoX91WhmqjKHWEpG0w31exqOuuFTtDESZrqttzEDqd5fvvcsSYfx3ATAOe2zK1rGXLr8M5YE=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "ПостНаука — образовательная платформа для тех, кто считает научное мышление главным инструментом познания себя и мира.\n\nС 2012 года мы создаем просветительский контент с лучшими учеными и экспертами со всего мира. Наша миссия — сделать научное знание понятным и доступным каждому.",
+        "tags": [
+          "Ciência",
+          "Educação",
+          "Filosofia"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_tamara_eidelman",
+        "name": "Tamara Eidelman",
+        "url": "https://www.youtube.com/@TamaraEidelmanHistory",
+        "avatar": "https://yt3.googleusercontent.com/PY8dpEErGSK1CO4kDNGrl9eLLe2yxs6Aax9z8gTVB16_SUudbHInKe2CmYh8Vv2_c664sHUdhXg=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Добро пожаловать на «Истории с Тамарой Эйдельман». \n\nРимский оратор Цицерон сказал, что История — учительница жизни. С тех пор все постоянно доказывают, что история никого и ничему не учит. \n\nНаши уроки истории — это не те уроки, которые происходят в школе, это рассказ о проблемах и событиях, которые всем нам стоит обдумать — а значит, чему-то научиться.\n\n🎲🎓 Подписывайтесь на мой Квиз-лекторий – hunters.tamaraeidelman.com\n\nEidelman VPN – https://t.me/eidelmanvpnbot?start=ytchannel_main\n\nПоддержите выход новых уроков на Patreon – https://patreon.com/eidelman\n\nДля коммерческих предложений — tv.eidelman@gmail.com",
+        "tags": [
+          "História",
+          "Educação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_redroom",
+        "name": "Redroom",
+        "url": "https://www.youtube.com/@RedRoomLIMB",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_mxzaIAWfMJqnBaQr1Y-_B9VUCO3JO83_9ThRzcsRQkCQ=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Привет, меня зовут Егор Зырянов, и вы на канале Redroom, где говорят о мертвом и мертвых - об истории. \nМы рассказываем о жизнях великих людей так, чтобы вы поняли, что это тоже люди, мы не смотрим на историю оценочно (если это только не оценка \"забавно или нет\"), говорим про культуру без слишком серьезных щей, но стараемся не забывать  о важном.\nПрисоединяйся.\nБусти для поддержки канала: https://boosty.to/redroomlimb \nПатреон для поддержки канала (если у вас зарубежная карта): https://www.patreon.com/user?u=3198430\n\nРекламное партнерство:\nredroomadv@gmail.com\n\nНекоммерческие предложения и коллаборации:\nrooomred@gmail.com\n\nA+ Включен в перечень персональных страниц: https://www.gosuslugi.ru/snet/67b71b4d9a7d4b3de1974887",
+        "tags": [
+          "História",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_utopia_show",
+        "name": "Utopia Show",
+        "url": "https://www.youtube.com/@UtopiaShow",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_l8H_LiAtZ8v69zPtvzXGWw6tp1mXTJwK4Vdoi7YjDvH8U=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Реклама:\nutopiashow.adv@gmail.com\n#utopia_show #topatella #topsecret \n\nРегистрация в перечне РКН: https://rknn.link/jf",
+        "tags": [
+          "Curiosidades",
+          "Ciência",
+          "Humor"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_wylsacom",
+        "name": "Wylsacom",
+        "url": "https://www.youtube.com/@Wylsacom",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_m_2RTpGdZH6AJiHDKF4EuHdHpWMZG3M2EeNTV64kiLzpY=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Привет, тут у нас просто самый популярный канал в России о технологиях и жизни в ногу со временем. Вливайся!\nСайт о технологиях - https://wylsa.com/\nКонтактная информация и специальные проекты https://wylsacom.media/\n\nРегистрация в перечне владельцев страниц в соцсетях: https://clck.ru/3FrPQJ",
+        "tags": [
+          "Tecnologia"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_droider",
+        "name": "Droider",
+        "url": "https://www.youtube.com/@DroiderMedia",
+        "avatar": "https://yt3.googleusercontent.com/3Oizn0TTKCaIwKsUoeLCE4e86c_lmX-q_ft4FOoyKlRkZjYqgGajmOPAMzZq8NbmXZqHqjljjA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Нескучно о технологиях, которые уже меняют мир.\n\nРазбираем новинки гаджетов, тестируем роботов, объясняем ИИ. Наш принцип - «просто о сложном»: о науке, космосе и стремительном мире будущего. Без занудства и сухих цифр - только то, что действительно важно.\n\nНа связи Валерий Истишев и Митя Иванов.\nПодписывайтесь - и до встречи в будущем! 🚀\n\nПо вопросам рекламы: \ndroider@avtormedia.ru\n\nA+ Включен в перечень персональных страниц: https://www.gosuslugi.ru/snet/67ac4a562189cb207b433450",
+        "tags": [
+          "Tecnologia",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_vdud",
+        "name": "вДудь",
+        "url": "https://www.youtube.com/@vdud",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nwmjRmaoZAfhcnFhMnWhmYqUfr5VmePsDNVqrBHurAtA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Здесь задают вопросы",
+        "tags": [
+          "Entrevistas",
+          "Documentários"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_redactsiya",
+        "name": "Редакция",
+        "url": "https://www.youtube.com/@redactsiya",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_lnRhwaf3iwmhTjPqmPJykTzFPRdNj2oBG-7Ro4qhugQhs=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "YouTube-канал Алексея Пивоварова\n\nСотрудничество:\ninfo@redakciya.com",
+        "tags": [
+          "Documentários",
+          "Notícias",
+          "Geopolítica"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_kuplinov",
+        "name": "Kuplinov ► Play",
+        "url": "https://www.youtube.com/@kuplinovplay",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nHvLKFELNW-4nDDyyaNwhUTBdPK_s0fs0mwik4Bte9jd8=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Здесь можно поржать, отложить кирпичей, снять стресс и сбросить вес.\nА+ https://vk.cc/cFuPHR",
+        "tags": [
+          "Games",
+          "Humor"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_oblomoff",
+        "name": "oblomoff",
+        "url": "https://www.youtube.com/@oblomoffood",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_mTvk8uW89CD-3mALXlK6vhp9NWkMOH29rj52yQ3PN2vjU=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Рецепты еды, а также обзоры на доставки еды по Санкт-Петербургу и Москве.\nПо вопросам рекламы -\noblomoffadvert@gmail.com\nРегистрация канала: https://knd.gov.ru/license?id=6763e7606aa9672b96ed81f7&registryType=bloggersPermission",
+        "tags": [
+          "Gastronomia",
+          "Vlog"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_lazerson",
+        "name": "Зона Лазерсoнов",
+        "url": "https://www.youtube.com/@zonalazersonov",
+        "avatar": "https://yt3.googleusercontent.com/HsFL92G8JSeAbUfPd1gDTQIuT6BkYtWqUErD-R2xHqTp0Pag7hII9TFd6lgG1v0RLI_6dEAWNA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Я Илья Лазерсон, шеф-повар с 40-летним стажем, научу вас готовить без граммов и миллилитров! В моей копилке: \n- 2 образования в области кулинарии\n- более 150 написанных книг о еде \n- приготовление еды для королевы Англии и других известных личностей\n- 25 лет на ТВ и радио\n- опыт преподавания в университетах и техникумах\n- тысячи довольных учеников \n... и многое другое\n\nМои кулинарные курсы - lazerson.zone\nМастер-классы в моей студии - lazerson.ru\n\nТелеграм-канал: https://telegram.me/lazerzona \nVK Видео: https://vkvideo.ru/@i.lazerson/\nДзен - https://dzen.ru/zonalazersona\nRUTUBE - https://rutube.ru/channel/38461327/\n\nhttps://knd.gov.ru/license?\nid=673769fa340096358ba66220&registryType=\nbloggersPermission",
+        "tags": [
+          "Gastronomia"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_comprehensible_russian",
+        "name": "Comprehensible Russian",
+        "url": "https://www.youtube.com/@ComprehensibleRussian",
+        "avatar": "https://yt3.googleusercontent.com/FIJPoZXZI4N1a7XHI7gY8QKUP0qt70XJwtoNX7Qh1u_5xf1IMjp8Lw1h26jOsycgnx35c_6utTQ=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Try our all-in-one Russian immersion platform with a comprehensive video library, a built-in progress tracker, and powerful learning tools\n\n👉 https://comprehensiblerussian.com\n\n\n\n────────────────────\n\n\n\nComprehensible Russian is a place for uninterrupted Russian immersion and meaningful listening practice — whether you learn through comprehensible input or follow a more traditional approach. Our videos make Russian understandable without translation, subtitles, or heavy grammar study, helping you build listening comprehension and an intuitive feel for the language.\n\n────────────────────\n\n\n\n#comprehensiblerussian #comprehensibleinput  #listeningpractice  #effortlessrussian #learnrussian #russianlanguage #russianonly #russianimmersion",
+        "tags": [
+          "Materiais Adaptados",
+          "Vlog"
+        ],
+        "beginnerFriendly": true,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_sergey_storyteller",
+        "name": "Sergey Storyteller",
+        "url": "https://www.youtube.com/@SergeyStoryteller",
+        "avatar": "https://yt3.googleusercontent.com/KpYj3CZjyzRm0JgpZLBAg-LJX76DgvTMAh3QgUqRzN-i8BA6Lkiq6XjJhElkdGwYX1TeEuJr=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Hi! I’m Sergey! I’m creating easy and comprehensible stories in Russian. \nI’m teaching Russian since 2016, and although I’m not a professional teacher, I do have a lot of experience and I’m a language learner myself. I use comprehensible input (CI) and TPRS, which are some of the best methods in natural language acquisition. On my channel you don’t have to memorize bunch of words or learning grammar rules. Just sit, watch, read and enjoy! \n\nFREE course for absolute beginners: \nhttps://storysergey.com/BEG1\n\nCourse for early beginners: \nhttps://storysergey.com/BEG2\n\nGet PDF transcripts and vocabulary list for all videos: \nhttps://storysergey.com/MEMBERSHIP\n\nPractice Russian for FREE with others: \nhttps://storysergey.com/COMMUNITY \n\nTo book lesson with me: \nhttps://storysergey.com/LESSON \n\nListen to my Podcast:  \nhttps://storysergey.com/PODCAST",
+        "tags": [
+          "Materiais Adaptados",
+          "Cultura"
+        ],
+        "beginnerFriendly": true,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
+      },
+      {
+        "id": "ru_inhale_russian",
+        "name": "Inhale Russian",
+        "url": "https://www.youtube.com/@InhaleRussian",
+        "avatar": "https://yt3.googleusercontent.com/5Z6uoF0QCOgQl9EGjMf3tAexIqErlTDt_Mj3vayZJC_nVhDVUzCDnitC1-IBQ0JEXiejCtaX=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Underground content for learning Russian",
+        "tags": [
+          "Materiais Adaptados",
+          "Vlog",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "platform": null,
+        "originalLanguage": null,
+        "originalLanguageLabel": null
       }
     ],
     "Podcasts": [
