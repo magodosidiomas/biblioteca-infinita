@@ -9,14 +9,14 @@ const __dirname = path.dirname(__filename)
 
 async function resolveChannelAvatar(rawUrl: string): Promise<string | null> {
   const urls: string[] = [rawUrl]
-  const cMatch = rawUrl.match(/youtube\.com\/c\/([^\/?#]+)/i)
+  const cMatch = rawUrl.match(/youtube\.com\/c\/([^/?#]+)/i)
   if (cMatch) {
     urls.push(`https://www.youtube.com/@${cMatch[1]}`)
   }
   const root = rawUrl.replace(/\/(videos|featured|playlists|search)\/?.*$/i, '')
   if (root !== rawUrl) {
     urls.push(root)
-    const cMatch2 = root.match(/youtube\.com\/c\/([^\/?#]+)/i)
+    const cMatch2 = root.match(/youtube\.com\/c\/([^/?#]+)/i)
     if (cMatch2) {
       urls.push(`https://www.youtube.com/@${cMatch2[1]}`)
     }
@@ -392,7 +392,7 @@ export function syncChannelsTsFromData(data: Record<string, any>) {
           accent: c.accent || null,
           flag: c.flag || null,
           language: langKey,
-          topics: c.tags || c.topics || ['Geral']
+          topics: c.tags || c.topics || []
         })
       })
     })

@@ -114,6 +114,12 @@ export const TAG_CATEGORIES: TagCategory[] = [
       "Curiosidades",
       "Entrevistas",
       "Humor",
+      "Linguística",
+      "Geografia",
+      "Negócios",
+      "Empreendedorismo",
+      "Saúde",
+      "Carreira",
     ],
   },
 ]
@@ -428,6 +434,23 @@ export const TAG_ALIASES: Record<string, string> = {
   "shadowing": "Shadowing",
   "entonacao": "Entonação",
   "entonação": "Entonação",
+
+  // Aliases adicionais & saneamento
+  "audiovisual": "Cinema",
+  "futurismo": "Tecnologia",
+  "cultura geek": "Cultura",
+  "entretenimento": "Cultura",
+  "conversacao": "Diálogos",
+  "conversação": "Diálogos",
+  "linguistica": "Linguística",
+  "linguística": "Linguística",
+  "geografia": "Geografia",
+  "negocios": "Negócios",
+  "negócios": "Negócios",
+  "empreendedorismo": "Empreendedorismo",
+  "saude": "Saúde",
+  "saúde": "Saúde",
+  "carreira": "Carreira",
 }
 
 // Normalizador de busca

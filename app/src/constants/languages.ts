@@ -64,7 +64,7 @@ export const INITIAL_LANGS: LanguageItem[] = [
     "id": "spanish",
     "name": "Espanhol",
     "flag": "🇪🇸",
-    "active": false
+    "active": true
   },
   {
     "id": "japanese",
@@ -265,5 +265,63 @@ export const LANGUAGE_CODES: Record<string, string> = {
 export function getLanguageCode(id: string): string {
   if (!id) return '';
   return LANGUAGE_CODES[id.toLowerCase()] || id.slice(0, 2).toUpperCase();
+}
+
+export const LANG_LABELS: Record<string, string> = {
+  english: 'Inglês',
+  german: 'Alemão',
+  french: 'Francês',
+  spanish: 'Espanhol',
+  italian: 'Italiano',
+  russian: 'Russo',
+  japanese: 'Japonês',
+  portuguese: 'Português',
+  polish: 'Polonês',
+  ukrainian: 'Ucraniano',
+  arabic: 'Árabe',
+  latin: 'Latim',
+  korean: 'Coreano',
+  chinese: 'Mandarim',
+  dutch: 'Holandês',
+  swedish: 'Sueco',
+  norwegian: 'Norueguês',
+  danish: 'Dinamarquês',
+  finnish: 'Finlandês',
+  turkish: 'Turco',
+  greek: 'Grego',
+  hebrew: 'Hebraico',
+  hindi: 'Hindi',
+  vietnamese: 'Vietnamita',
+  thai: 'Tailandês',
+  indonesian: 'Indonésio',
+  czech: 'Tcheco',
+  hungarian: 'Húngaro',
+  romanian: 'Romeno',
+};
+
+export const LABEL_TO_KEY: Record<string, string> = Object.fromEntries(
+  Object.entries(LANG_LABELS).flatMap(([k, v]) => [
+    [k, k],
+    [v.toLowerCase(), k],
+    [v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), k],
+  ])
+);
+
+export function normalizeLangKey(raw?: string | null, fallback = 'english'): string {
+  if (!raw) return fallback;
+  const clean = raw.toLowerCase().trim();
+  const ascii = clean.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return LABEL_TO_KEY[clean] || LABEL_TO_KEY[ascii] || clean;
+}
+
+export function inferPlatformFromUrl(url: string, explicitPlatform?: string | null): string {
+  if (explicitPlatform && explicitPlatform.trim()) return explicitPlatform.trim();
+  const u = (url || '').toLowerCase();
+  if (u.includes('youtube.com') || u.includes('youtu.be')) return 'YouTube';
+  if (u.includes('disneyplus.com')) return 'Disney+';
+  if (u.includes('primevideo.com') || u.includes('amazon.com')) return 'Prime Video';
+  if (u.includes('tv.apple.com')) return 'Apple TV+';
+  if (u.includes('max.com') || u.includes('hbomax.com')) return 'Max';
+  return 'Netflix';
 }
 

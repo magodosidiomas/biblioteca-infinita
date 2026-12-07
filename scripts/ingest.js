@@ -21,9 +21,9 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const { URL } = require('url');
+const { syncChannelsFromData } = require('./sync-channels.js');
 
 const CONTENT_PATH = path.resolve(__dirname, '../app/src/data/content.json');
-const CHANNELS_PATH = path.resolve(__dirname, '../app/src/data/channels.ts');
 const TAGS_PATH = path.resolve(__dirname, '../app/src/constants/tags.ts');
 const VITE_CONFIG_PATH = path.resolve(__dirname, '../app/vite.config.ts');
 const VALIDATE_SCRIPT = path.resolve(__dirname, 'validate-catalog.js');
@@ -253,64 +253,7 @@ async function auditSubtitles(videoIds, maxSamples = 8) {
 // ==========================================
 // 5. ATOMIC DUAL-SYNC & PERSISTENCE
 // ==========================================
-function syncChannelsTs(content) {
-  const mapCat = {
-    YouTube: 'youtube',
-    Podcasts: 'podcasts',
-    Séries: 'series',
-    Professores: 'professores',
-    Pronúncia: 'professores',
-    Recursos: 'sites'
-  };
-
-  const items = [];
-
-  Object.keys(content).forEach((langKey) => {
-    const langObj = content[langKey] || {};
-    Object.keys(langObj).forEach((k) => {
-      const targetCat = mapCat[k];
-      if (!targetCat) return;
-
-      (langObj[k] || []).forEach((c) => {
-        const rawInitials = (c.name || c.title || langKey.slice(0, 2).toUpperCase())
-          .split(' ')
-          .filter(Boolean)
-          .map((w) => w[0])
-          .join('')
-          .slice(0, 2)
-          .toUpperCase();
-
-        let desc = (c.desc || c.description || '')
-          .replace(/&#39;/g, "'")
-          .replace(/&quot;/g, '"')
-          .replace(/&amp;/g, '&')
-          .replace(/\s+/g, ' ')
-          .trim();
-
-        items.push({
-          id: c.id || `${langKey}_${(c.name || c.title || '').toLowerCase().replace(/[^a-z0-9]/g, '')}`,
-          category: targetCat,
-          title: c.name || c.title,
-          url: c.url || '#',
-          avatar: c.avatar || null,
-          initials: rawInitials || langKey.slice(0, 2).toUpperCase(),
-          description: desc,
-          beginnerFriendly: Boolean(c.difficulty === 'iniciante' || (c.tags || []).includes('Iniciante') || c.beginnerFriendly),
-          subtitlesAvailable: Boolean(c.subtitleTag === 'Legendas [CC]' || c.subtitleTag === 'Legendas bilíngues' || c.subtitlesAvailable),
-          transcriptUrl: c.transcriptUrl || c.transcript || null,
-          avgDuration: c.avgDuration || null,
-          accent: c.accent || null,
-          flag: c.flag || null,
-          language: langKey,
-          topics: c.tags || c.topics || []
-        });
-      });
-    });
-  });
-
-  const fileContent = `import type { ChannelItem } from '../types/content';\n\nexport const CHANNELS: ChannelItem[] = ${JSON.stringify(items, null, 2)};\n`;
-  fs.writeFileSync(CHANNELS_PATH, fileContent, 'utf-8');
-}
+// Delegado para syncChannelsFromData (scripts/sync-channels.js)
 
 // ==========================================
 // 6. MAIN INGESTION PIPELINE
@@ -392,8 +335,8 @@ async function ingestChannel(rawUrl, options = {}) {
 
   fs.writeFileSync(CONTENT_PATH, JSON.stringify(content, null, 2), 'utf8');
 
-  // Sincronização channels.ts
-  syncChannelsTs(content);
+  // Sincronização channels.ts + channels.json
+  syncChannelsFromData(content);
   console.log(`   📦 Dual-sync executado: content.json + channels.ts sincronizados.`);
 
   // Invalidação de Cache Vite
@@ -509,5 +452,5 @@ module.exports = {
   ingestChannel,
   extractYouTubeMetadata,
   auditSubtitles,
-  syncChannelsTs
+  syncChannelsTs: syncChannelsFromData
 };
