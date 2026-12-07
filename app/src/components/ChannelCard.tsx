@@ -65,8 +65,9 @@ export const ChannelCard: React.FC<ChannelCardProps> = ({
               e.stopPropagation();
               onToggleFavorite(channel.id);
             }}
-            className="w-8 h-8 rounded-lg hover:bg-zinc-800/60 flex items-center justify-center flex-shrink-0 transition-all text-zinc-600 hover:text-rose-500 active:scale-95 cursor-pointer z-10"
+            className="w-10 h-10 md:w-8 md:h-8 rounded-lg hover:bg-zinc-800/60 flex items-center justify-center flex-shrink-0 transition-all text-zinc-600 hover:text-rose-500 active:scale-95 cursor-pointer z-10"
             title={isFavorite ? 'Desfavoritar' : 'Favoritar'}
+            aria-label={isFavorite ? 'Desfavoritar' : 'Favoritar'}
           >
             <Heart
               className={`w-[18px] h-[18px] transition-colors ${

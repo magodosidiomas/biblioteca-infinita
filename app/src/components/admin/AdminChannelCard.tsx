@@ -43,14 +43,14 @@ export const AdminChannelCard: React.FC<AdminChannelCardProps> = ({ channel: c, 
             <div className="font-bold text-[15px] text-[#f4f4f5] truncate">{c.title}</div>
           </div>
 
-          <div className="flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
+          <div className="flex items-center gap-1.5 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity">
             <button
               type="button"
               onClick={(e) => {
                 e.stopPropagation();
                 onEdit(c);
               }}
-              className="bg-[#18181b] hover:bg-[#27272a] border border-[#3f3f46] rounded-md px-2.5 py-1 text-xs font-medium text-[#d4d4d8] cursor-pointer"
+              className="bg-[#18181b] hover:bg-[#27272a] border border-[#3f3f46] rounded-md px-3 py-1.5 md:px-2.5 md:py-1 text-xs font-medium text-[#d4d4d8] cursor-pointer"
             >
               Editar
             </button>

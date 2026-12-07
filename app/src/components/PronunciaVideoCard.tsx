@@ -10,7 +10,7 @@ interface PronunciaVideoCardProps {
   isPreview?: boolean;
 }
 
-export function resolveYouTubeThumbnail(url: string, fallbackAvatar?: string | null): string | null {
+function resolveYouTubeThumbnail(url: string, fallbackAvatar?: string | null): string | null {
   const m = (url || '').match(/(?:youtube\.com\/(?:watch\?.*v=|shorts\/|live\/|embed\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/i);
   if (m && m[1]) {
     return `https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg`;

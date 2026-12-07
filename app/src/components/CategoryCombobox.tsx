@@ -19,10 +19,15 @@ export const CategoryCombobox: React.FC<CategoryComboboxProps> = ({
   const wrapperRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
+  const closeDesktopMenu = () => {
+    setIsOpen(false);
+    setSearch('');
+  };
+
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
       if (wrapperRef.current && !wrapperRef.current.contains(event.target as Node)) {
-        setIsOpen(false);
+        closeDesktopMenu();
       }
     };
     document.addEventListener('mousedown', handleClickOutside);
@@ -32,13 +37,11 @@ export const CategoryCombobox: React.FC<CategoryComboboxProps> = ({
   useEffect(() => {
     if (isOpen) {
       setTimeout(() => searchInputRef.current?.focus(), 50);
-    } else {
-      setSearch('');
     }
   }, [isOpen]);
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
-    if (e.key === 'Escape') setIsOpen(false);
+    if (e.key === 'Escape') closeDesktopMenu();
   };
 
   const filteredTopics = useMemo(() => {
@@ -63,8 +66,10 @@ export const CategoryCombobox: React.FC<CategoryComboboxProps> = ({
   const handleTriggerClick = () => {
     if (typeof window !== 'undefined' && window.innerWidth < 768) {
       setIsMobileSheetOpen(true);
+    } else if (isOpen) {
+      closeDesktopMenu();
     } else {
-      setIsOpen((prev) => !prev);
+      setIsOpen(true);
     }
   };
 

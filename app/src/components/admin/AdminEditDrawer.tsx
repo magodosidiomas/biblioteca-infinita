@@ -1,8 +1,14 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import type { ChannelItem, MediaCategory } from '../../types/content';
-import { INITIAL_LANGS, LANG_STORAGE_KEY, mergeWithInitialLangs, type LanguageItem } from '../../constants/languages';
+import {
+  INITIAL_LANGS,
+  LANG_STORAGE_KEY,
+  mergeWithInitialLangs,
+  inferPlatformFromUrl,
+  normalizeLangKey,
+  type LanguageItem,
+} from '../../constants/languages';
 import { resolveTag } from '../../constants/tags';
-import { inferPlatformFromUrl, normalizeLangKey } from '../SeriesMovieCard';
 
 interface AdminEditDrawerProps {
   channel: ChannelItem | null;
@@ -112,20 +118,27 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
   onSave,
   onDelete,
 }) => {
-  const [url, setUrl] = useState('');
-  const [title, setTitle] = useState('');
-  const [description, setDescription] = useState('');
-  const [category, setCategory] = useState<MediaCategory>('youtube');
-  const [beginner, setBeginner] = useState(false);
-  const [subtitles, setSubtitles] = useState(false);
-  const [transcriptUrl, setTranscriptUrl] = useState('');
-  const [avgDuration, setAvgDuration] = useState('');
-  const [tagsStr, setTagsStr] = useState('');
-  const [language, setLanguage] = useState('english');
-  const [avatar, setAvatar] = useState('');
-  const [platform, setPlatform] = useState<string | null>(null);
-  const [originalLanguage, setOriginalLanguage] = useState<string | null>(null);
-  const [originalLanguageLabel, setOriginalLanguageLabel] = useState<string | null>(null);
+  const initialStudyLang = channel?.language || 'english';
+  const [url, setUrl] = useState(channel?.url || '');
+  const [title, setTitle] = useState(channel?.title || '');
+  const [description, setDescription] = useState(channel?.description || '');
+  const [category, setCategory] = useState<MediaCategory>(channel?.category || 'youtube');
+  const [beginner, setBeginner] = useState(channel?.beginnerFriendly || false);
+  const [subtitles, setSubtitles] = useState(channel?.subtitlesAvailable || false);
+  const [transcriptUrl, setTranscriptUrl] = useState(channel?.transcriptUrl || '');
+  const [avgDuration, setAvgDuration] = useState(
+    channel?.avgDuration ? String(channel.avgDuration).replace(/[^0-9]/g, '') : ''
+  );
+  const [tagsStr, setTagsStr] = useState((channel?.topics || []).join(', '));
+  const [language, setLanguage] = useState(initialStudyLang);
+  const [avatar, setAvatar] = useState(channel?.avatar || '');
+  const [platform, setPlatform] = useState<string | null>(channel?.platform || null);
+  const [originalLanguage, setOriginalLanguage] = useState<string | null>(
+    normalizeLangKey(channel?.originalLanguage, initialStudyLang)
+  );
+  const [originalLanguageLabel, setOriginalLanguageLabel] = useState<string | null>(
+    channel?.originalLanguageLabel || null
+  );
   const [isFetching, setIsFetching] = useState(false);
   const [isRefetchingAvatar, setIsRefetchingAvatar] = useState(false);
 
@@ -141,27 +154,6 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
     }
     return INITIAL_LANGS;
   });
-
-  useEffect(() => {
-    if (channel) {
-      setUrl(channel.url || '');
-      setTitle(channel.title || '');
-      setDescription(channel.description || '');
-      setCategory(channel.category || 'youtube');
-      setBeginner(channel.beginnerFriendly || false);
-      setSubtitles(channel.subtitlesAvailable || false);
-      setTranscriptUrl(channel.transcriptUrl || '');
-      setAvgDuration(channel.avgDuration ? String(channel.avgDuration).replace(/[^0-9]/g, '') : '');
-      setTagsStr((channel.topics || []).join(', '));
-      const studyLang = channel.language || 'english';
-      setLanguage(studyLang);
-      setAvatar(channel.avatar || '');
-      setPlatform(channel.platform || null);
-      const normOrig = normalizeLangKey(channel.originalLanguage, studyLang);
-      setOriginalLanguage(normOrig);
-      setOriginalLanguageLabel(channel.originalLanguageLabel || null);
-    }
-  }, [channel]);
 
   if (!isOpen || !channel) return null;
 
@@ -254,7 +246,12 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
     <>
       <div onClick={onClose} className="fixed inset-0 bg-black/65 backdrop-blur-[3px] z-[90] cursor-pointer" />
 
-      <div className="fixed top-0 right-0 bottom-0 w-[460px] max-w-[92vw] bg-[#111114] border-l border-[#27272a] z-[100] flex flex-col shadow-2xl">
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label={meta.headerTitle}
+        className="fixed top-0 right-0 bottom-0 w-[460px] max-w-[92vw] bg-[#111114] border-l border-[#27272a] z-[100] flex flex-col shadow-2xl"
+      >
         <div className="px-5 py-4 border-b border-[#1f1f23] flex justify-between items-center">
           <div className="flex items-center gap-2">
             <h2 className="text-base font-bold text-[#f4f4f5]">{meta.headerTitle}</h2>
@@ -270,7 +267,7 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
               </a>
             )}
           </div>
-          <button type="button" onClick={onClose} className="text-[#a1a1aa] hover:text-white text-lg p-1 cursor-pointer" aria-label="Fechar">✕</button>
+          <button type="button" onClick={onClose} className="text-[#a1a1aa] hover:text-white text-lg min-w-[40px] min-h-[40px] flex items-center justify-center rounded-lg hover:bg-[#18181b] cursor-pointer" aria-label="Fechar">✕</button>
         </div>
 
         <div className="p-5 overflow-y-auto flex-1 space-y-3.5">
@@ -339,7 +336,7 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
           </div>
 
           {/* Linha 1: Título e Idioma lado a lado (Identidade Rápida) */}
-          <div className="grid grid-cols-[1fr_140px] gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-[1fr_140px] gap-3">
             <div>
               <div className="flex justify-between items-center mb-1.5">
                 <label className="text-[12.5px] font-medium text-[#d4d4d8]">Título</label>
@@ -378,7 +375,7 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
 
           {/* Se for Série ou Filme: Idioma Original e Plataforma */}
           {isPosterCategory && (
-            <div className="grid grid-cols-2 gap-3 bg-[#141418] border border-[#27272a] rounded-xl p-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-[#141418] border border-[#27272a] rounded-xl p-3">
               <div>
                 <label className="block text-[12px] font-medium text-[#d4d4d8] mb-1">Idioma original da obra</label>
                 <select
@@ -600,7 +597,7 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
           )}
         </div>
 
-        <div className="p-4 border-t border-[#1f1f23] flex justify-between items-center">
+        <div className="p-4 border-t border-[#1f1f23] flex justify-between items-center gap-3">
           <button
             type="button"
             onClick={() => {
@@ -609,7 +606,7 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
                 onClose();
               }
             }}
-            className="text-xs font-medium text-[#ef4444] border border-[#7f1d1d] bg-[#18181b] hover:bg-[#27272a] px-3 py-1.5 rounded-md transition-colors cursor-pointer"
+            className="text-xs font-medium text-[#ef4444] border border-[#7f1d1d] bg-[#18181b] hover:bg-[#27272a] px-3.5 py-2.5 min-h-[44px] sm:min-h-0 sm:px-3 sm:py-1.5 rounded-md transition-colors cursor-pointer"
           >
             Excluir {meta.entityNoun}
           </button>
@@ -618,7 +615,7 @@ export const AdminEditDrawer: React.FC<AdminEditDrawerProps> = ({
             onClick={handleSave}
             disabled={!canSave}
             title={!hasValidTags ? "Adicione pelo menos 1 tag para salvar" : undefined}
-            className="bg-[#f4f4f5] text-[#09090b] hover:bg-white text-[13px] font-semibold px-4 py-1.5 rounded-lg transition-colors cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed"
+            className="bg-[#f4f4f5] text-[#09090b] hover:bg-white text-[13px] font-semibold px-4 py-2.5 min-h-[44px] sm:min-h-0 sm:py-1.5 rounded-lg transition-colors cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed"
           >
             Salvar alterações
           </button>

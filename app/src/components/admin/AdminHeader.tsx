@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
-import type { LanguageItem } from '../../constants/languages';
+import { Plus, ExternalLink } from 'lucide-react';
+import { getLanguageCode, type LanguageItem } from '../../constants/languages';
 import { FlagIcon } from '../FlagIcon';
 
 export type AdminView = 'content' | 'new' | 'languages';
@@ -55,23 +56,23 @@ export const AdminHeader: React.FC<AdminHeaderProps> = ({
 
   return (
     <div className="border-b border-[#1f1f23] bg-[#09090b] sticky top-0 z-50">
-      <div className="max-w-[1180px] mx-auto px-6 h-14 flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <a href="/" className="flex items-center gap-2.5 font-bold text-[15px] text-[#f4f4f5] no-underline">
+      <div className="max-w-[1180px] mx-auto px-4 md:px-6 min-h-14 py-2 md:py-0 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2 sm:gap-3">
+          <a href="/" className="flex items-center gap-2 font-bold text-[15px] text-[#f4f4f5] no-underline">
             <span className="text-xl">🧙🏻‍♂️</span>
-            <span>Biblioteca Infinita</span>
+            <span className="hidden sm:inline">Biblioteca Infinita</span>
           </a>
           <span className="text-xs font-semibold px-2 py-0.5 rounded-md bg-purple-500/10 text-purple-400 border border-purple-500/20 tracking-wider">
             ADMIN
           </span>
         </div>
 
-        <div className="flex items-center gap-3">
-          <nav className="flex items-center gap-1.5">
+        <div className="flex items-center gap-2 sm:gap-3 flex-wrap">
+          <nav className="flex items-center gap-1 sm:gap-1.5">
             <button
               type="button"
               onClick={() => onViewChange('content')}
-              className={`text-[13px] px-3 py-1.5 rounded-md font-medium transition-colors cursor-pointer ${
+              className={`text-[13px] px-2.5 sm:px-3 py-1.5 rounded-md font-medium transition-colors cursor-pointer ${
                 currentView === 'content'
                   ? 'bg-[#18181b] text-[#f4f4f5] font-semibold border border-[#27272a]'
                   : 'text-[#a1a1aa] hover:text-[#f4f4f5] bg-transparent'
@@ -83,7 +84,7 @@ export const AdminHeader: React.FC<AdminHeaderProps> = ({
             <button
               type="button"
               onClick={() => onViewChange('languages')}
-              className={`text-[13px] px-3 py-1.5 rounded-md font-medium transition-colors cursor-pointer ${
+              className={`text-[13px] px-2.5 sm:px-3 py-1.5 rounded-md font-medium transition-colors cursor-pointer ${
                 currentView === 'languages'
                   ? 'bg-[#18181b] text-[#f4f4f5] font-semibold border border-[#27272a]'
                   : 'text-[#a1a1aa] hover:text-[#f4f4f5] bg-transparent'
@@ -96,14 +97,15 @@ export const AdminHeader: React.FC<AdminHeaderProps> = ({
           <button
             type="button"
             onClick={() => onViewChange('new')}
-            className={`text-[13px] px-3.5 py-1.5 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
+            className={`text-[13px] px-2.5 sm:px-3.5 py-1.5 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
               currentView === 'new'
                 ? 'bg-white text-[#09090b] shadow-sm'
                 : 'bg-[#f4f4f5] text-[#09090b] hover:bg-white active:scale-95'
             }`}
           >
-            <span>+</span>
-            <span>Novo conteúdo</span>
+            <Plus className="w-4 h-4 stroke-[2]" />
+            <span className="hidden sm:inline">Novo conteúdo</span>
+            <span className="sm:hidden">Novo</span>
           </button>
 
           {onLanguageChange && (
@@ -113,12 +115,15 @@ export const AdminHeader: React.FC<AdminHeaderProps> = ({
                 onClick={() => setLangOpen((prev) => !prev)}
                 aria-expanded={langOpen}
                 aria-haspopup="listbox"
-                className={`h-8 px-3 rounded-lg bg-[#111114] border text-xs font-medium text-zinc-200 flex items-center gap-2 transition-colors cursor-pointer ${
+                className={`h-8 px-2.5 sm:px-3 rounded-lg bg-[#111114] border text-xs font-medium text-zinc-200 flex items-center gap-1.5 sm:gap-2 transition-colors cursor-pointer ${
                   langOpen ? 'border-zinc-700 bg-[#16161a]' : 'border-zinc-800 hover:border-zinc-700'
                 }`}
               >
                 <FlagIcon languageId={currentLang.id} flag={currentLang.flag} alt={currentLang.name} />
-                <span>{currentLang.name}</span>
+                <span className="sm:hidden font-semibold tracking-wider text-zinc-300">
+                  {getLanguageCode(currentLang.id)}
+                </span>
+                <span className="hidden sm:inline">{currentLang.name}</span>
                 <svg
                   className={`w-3.5 h-3.5 text-zinc-400 transition-transform duration-200 ${
                     langOpen ? 'rotate-180 text-zinc-200' : ''
@@ -171,9 +176,10 @@ export const AdminHeader: React.FC<AdminHeaderProps> = ({
 
           <a
             href="/"
-            className="text-[12px] text-[#a1a1aa] hover:text-[#f4f4f5] pl-3 border-l border-[#27272a] no-underline transition-colors"
+            className="text-[12px] text-[#a1a1aa] hover:text-[#f4f4f5] pl-2 sm:pl-3 border-l border-[#27272a] no-underline transition-colors inline-flex items-center gap-1.5"
           >
-            Sair ↗
+            <span>Sair</span>
+            <ExternalLink className="w-3.5 h-3.5" />
           </a>
         </div>
       </div>

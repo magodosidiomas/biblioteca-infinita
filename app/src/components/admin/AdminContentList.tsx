@@ -5,7 +5,8 @@ import { EmptyState } from '../EmptyState';
 import { AdminEditDrawer } from './AdminEditDrawer';
 import { AdminChannelCard } from './AdminChannelCard';
 import { PronunciaVideoCard } from '../PronunciaVideoCard';
-import { SeriesMovieCard, normalizeLangKey } from '../SeriesMovieCard';
+import { SeriesMovieCard } from '../SeriesMovieCard';
+import { matchesChannelFilters, sortChannels } from '../../utils/filterChannels';
 
 interface AdminContentListProps {
   channels: ChannelItem[];
@@ -103,55 +104,8 @@ export const AdminContentList: React.FC<AdminContentListProps> = ({
   }, [currentCategoryItems]);
 
   const filteredList = useMemo(() => {
-    const q = filters.searchQuery.toLowerCase().trim();
-    const list = currentCategoryItems.filter((item) => {
-      if (
-        q &&
-        !item.title.toLowerCase().includes(q) &&
-        !item.description.toLowerCase().includes(q) &&
-        !item.topics.some((t) => t.toLowerCase().includes(q))
-      ) {
-        return false;
-      }
-      if (filters.filterBeginner && !item.beginnerFriendly) return false;
-      if (filters.filterOriginalAudio && (item.category === 'series' || item.category === 'movies')) {
-        const studyLang = normalizeLangKey(item.language, 'english');
-        const origLang = normalizeLangKey(item.originalLanguage, studyLang);
-        if (origLang !== studyLang) return false;
-      }
-      if (filters.filterSubs) {
-        if (item.category === 'podcasts') {
-          if (!item.transcriptUrl) return false;
-        } else {
-          if (!item.subtitlesAvailable) return false;
-        }
-      }
-      if (
-        filters.selectedTopics &&
-        filters.selectedTopics.length > 0 &&
-        !filters.selectedTopics.some((selected) => item.topics?.includes(selected))
-      ) {
-        return false;
-      }
-      return true;
-    });
-
-    return [...list].sort((a, b) => {
-      if (activeTab === 'series' || activeTab === 'movies') {
-        const aStudy = normalizeLangKey(a.language, 'english');
-        const aOrig = normalizeLangKey(a.originalLanguage, aStudy);
-        const aIsOrig = aOrig === aStudy ? 1 : 0;
-
-        const bStudy = normalizeLangKey(b.language, 'english');
-        const bOrig = normalizeLangKey(b.originalLanguage, bStudy);
-        const bIsOrig = bOrig === bStudy ? 1 : 0;
-
-        if (bIsOrig !== aIsOrig) return bIsOrig - aIsOrig;
-      }
-
-      if (filters.sortBy === 'name-desc') return b.title.localeCompare(a.title);
-      return a.title.localeCompare(b.title);
-    });
+    const list = currentCategoryItems.filter((item) => matchesChannelFilters(item, filters));
+    return sortChannels(list, filters.sortBy, activeTab);
   }, [currentCategoryItems, filters, activeTab]);
 
   const tabLabel =
@@ -187,7 +141,7 @@ export const AdminContentList: React.FC<AdminContentListProps> = ({
   return (
     <div>
       <nav className="bg-[#09090b]">
-        <div className="max-w-[1180px] mx-auto px-6 flex gap-7 overflow-x-auto">
+        <div className="max-w-[1180px] mx-auto px-4 md:px-6 flex gap-6 md:gap-7 overflow-x-auto no-scrollbar">
           {TABS.map((tab) => {
             const isActive = activeTab === tab.id;
             return (
@@ -211,10 +165,13 @@ export const AdminContentList: React.FC<AdminContentListProps> = ({
       <FilterBar
         filters={filters}
         activeTab={activeTab}
+        categoryItems={currentCategoryItems}
         availableTopics={availableTopics}
+        showFavoritesFilter={false}
         onFilterChange={handleFilterChange}
+        onApplyFilters={setFilters}
         onResetFilters={() => setFilters(INITIAL_FILTERS)}
-        stickyClassName="sticky top-[56px]"
+        stickyClassName="sticky top-[56px] z-40"
       />
 
       <div className="max-w-[1180px] mx-auto px-6 py-6">
@@ -255,6 +212,7 @@ export const AdminContentList: React.FC<AdminContentListProps> = ({
       </div>
 
       <AdminEditDrawer
+        key={currentEditing?.id ?? 'closed'}
         channel={currentEditing}
         isOpen={!!currentEditing}
         onClose={closeDrawer}

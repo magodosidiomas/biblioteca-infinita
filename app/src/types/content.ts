@@ -7,7 +7,7 @@ export type MediaCategory =
   | 'professores'
   | 'pronuncia';
 
-export type SortOption = 'name-asc' | 'name-desc' | 'favs-first';
+export type SortOption = 'name-asc' | 'name-desc' | 'beginner-first' | 'shortest' | 'favs-first';
 
 export interface ChannelItem {
   id: string;

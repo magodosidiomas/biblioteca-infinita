@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preview — Filtro & Ordenação Mobile (Opção B)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .custom-scroll::-webkit-scrollbar { width: 5px; }
+    .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #27272a; border-radius: 9999px; }
+    input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+  </style>
+</head>
+<body class="bg-[#050507] text-zinc-100 antialiased">
+  <div class="max-w-[400px] mx-auto min-h-screen bg-[#09090b] sm:border-x sm:border-zinc-800/70 relative pb-24">
+    <div class="sticky top-0 z-30 bg-[#09090b]">
+      <header class="border-b border-zinc-800/80 px-4 h-14 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">🧙🏻‍♂️</span>
+          <span class="font-bold text-base tracking-[-0.015em] text-zinc-100">Biblioteca Infinita</span>
+        </div>
+        <span class="h-9 px-3 rounded-lg bg-[#111114] border border-zinc-800 text-sm font-medium text-zinc-200 inline-flex items-center gap-1.5">
+          <span>🇺🇸</span>
+          <span>EN</span>
+        </span>
+      </header>
+
+      <nav id="tabs-nav" class="px-4 flex items-center gap-6 overflow-x-auto no-scrollbar"></nav>
+
+      <section class="px-4 pt-3 pb-2 space-y-2.5">
+        <div class="relative">
+          <svg class="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="main-search" type="search" enterkeyhint="search" placeholder="Buscar por canal, assunto ou palavra-chave..." class="w-full h-10 pl-10 pr-10 rounded-lg bg-transparent border border-white/[0.08] focus:border-purple-500 text-base text-zinc-100 placeholder-zinc-500 focus:outline-none">
+          <button id="clear-search-btn" type="button" aria-label="Limpar busca" class="hidden absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg items-center justify-center text-zinc-400 hover:text-zinc-100">
+            <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <button id="btn-sort" type="button" class="h-10 px-3 rounded-lg bg-transparent border border-white/[0.08] text-sm font-medium text-zinc-300 flex items-center justify-center gap-2 transition-colors">
+            <svg class="w-4 h-4 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path d="m3 16 4 4 4-4M7 20V4M21 8l-4-4-4 4M17 4v16"/></svg>
+            <span>Ordenar</span>
+            <span id="sort-dot" class="hidden w-1.5 h-1.5 rounded-full bg-purple-400"></span>
+          </button>
+          <button id="btn-filter" type="button" class="h-10 px-3 rounded-lg bg-transparent border border-white/[0.08] text-sm font-medium text-zinc-300 flex items-center justify-center gap-2 transition-colors">
+            <svg class="w-4 h-4 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path d="M3 6h18M7 12h10M10 18h4"/></svg>
+            <span>Filtrar</span>
+            <span id="filter-badge" class="hidden bg-purple-500/20 text-purple-300 text-xs font-semibold px-1.5 py-0.5 rounded-md leading-none"></span>
+          </button>
+        </div>
+
+        <div id="active-chips-row" class="hidden items-center gap-2 overflow-x-auto no-scrollbar py-0.5 -mx-4 px-4"></div>
+      </section>
+    </div>
+
+    <main class="px-4 pt-3">
+      <div class="mb-3 flex items-center justify-between">
+        <h2 id="list-heading" class="text-[15px] font-bold tracking-[-0.015em] text-zinc-100"></h2>
+        <span id="list-count" class="text-xs font-medium text-zinc-400"></span>
+      </div>
+      <div id="cards-list" class="space-y-3"></div>
+    </main>
+
+    <!-- Bottom Sheet 1: Ordenar por -->
+    <div id="sort-backdrop" class="hidden fixed inset-0 z-40 bg-black/70 items-end justify-center">
+      <div id="sort-sheet" role="dialog" aria-modal="true" aria-label="Ordenar por" class="w-full max-w-[400px] bg-[#121215] rounded-t-[24px] p-5 pb-7 shadow-2xl">
+        <div class="w-10 h-1 rounded-full bg-zinc-700 mx-auto mb-4"></div>
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-base font-bold text-zinc-100">Ordenar por</h3>
+          <button id="close-sort-btn" type="button" aria-label="Fechar" class="w-9 h-9 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-100">
+            <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="sort-options" class="space-y-1"></div>
+      </div>
+    </div>
+
+    <!-- Bottom Sheet 2: Filtros Unificados -->
+    <div id="filter-backdrop" class="hidden fixed inset-0 z-40 bg-black/70 items-end justify-center">
+      <div id="filter-sheet" role="dialog" aria-modal="true" aria-label="Filtros" class="w-full max-w-[400px] h-[85dvh] max-h-[88dvh] bg-[#121215] rounded-t-[24px] p-5 flex flex-col shadow-2xl">
+        <div class="w-10 h-1 rounded-full bg-zinc-700 mx-auto mb-3 shrink-0"></div>
+        <div class="flex items-center justify-between mb-4 shrink-0">
+          <h3 class="text-base font-bold text-zinc-100">Filtros</h3>
+          <button id="draft-clear-btn" type="button" class="text-sm font-medium text-zinc-400 hover:text-zinc-100 px-2 py-1">Limpar</button>
+        </div>
+
+        <div class="flex-1 min-h-0 overflow-y-auto custom-scroll pr-1 space-y-5">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2.5">Filtros rápidos</div>
+            <div id="draft-quick-toggles" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2.5">Categorias</div>
+            <div class="relative mb-2.5">
+              <svg class="w-4 h-4 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="topic-search" type="search" enterkeyhint="search" placeholder="Buscar categoria..." class="w-full h-10 pl-9 pr-9 rounded-xl bg-zinc-900/90 border border-zinc-800 focus:border-zinc-600 text-base text-zinc-100 placeholder-zinc-500 focus:outline-none">
+              <button id="clear-topic-search" type="button" aria-label="Limpar busca de categoria" class="hidden absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-lg items-center justify-center text-zinc-400 hover:text-zinc-100">
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </button>
+            </div>
+            <div id="draft-topics-list" class="space-y-1"></div>
+          </div>
+        </div>
+
+        <div class="pt-3 shrink-0">
+          <button id="apply-filters-btn" type="button" class="w-full h-11 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-sm font-semibold transition-colors flex items-center justify-center shadow-lg shadow-purple-950/40"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ITEMS = [
+      { id: 'y1', category: 'youtube', title: 'Veritasium', description: 'Vídeos profundos sobre física, experimentos e ciência cotidiana.', beginnerFriendly: false, subtitlesAvailable: true, topics: ['Ciência', 'Curiosidades'], isFav: true },
+      { id: 'y2', category: 'youtube', title: 'Kurzgesagt', description: 'Animações didáticas sobre universo, biologia e tecnologia.', beginnerFriendly: true, subtitlesAvailable: true, topics: ['Ciência', 'Tecnologia'], isFav: false },
+      { id: 'y3', category: 'youtube', title: 'Easy English', description: 'Entrevistas de rua com legendas claras para treino de escuta.', beginnerFriendly: true, subtitlesAvailable: true, topics: ['Cotidiano', 'Cultura'], isFav: true },
+      { id: 'y4', category: 'youtube', title: 'Marques Brownlee', description: 'Análises detalhadas de smartphones, carros elétricos e hardware.', beginnerFriendly: false, subtitlesAvailable: true, topics: ['Tecnologia'], isFav: false },
+      { id: 'y5', category: 'youtube', title: 'Vox', description: 'Mini-documentários sobre sociedade, música, história e design.', beginnerFriendly: false, subtitlesAvailable: true, topics: ['Cultura', 'História'], isFav: false },
+      { id: 'y6', category: 'youtube', title: 'English with Lucy', description: 'Pronúncia britânica, vocabulário natural e expressões úteis.', beginnerFriendly: true, subtitlesAvailable: false, topics: ['Cotidiano', 'Cultura'], isFav: false },
+      { id: 'y7', category: 'youtube', title: 'Oversimplified', description: 'História mundial contada com humor rápido e mapas animados.', beginnerFriendly: false, subtitlesAvailable: false, topics: ['História', 'Humor'], isFav: false },
+      { id: 'p1', category: 'podcasts', title: '6 Minute English', description: 'Conversas curtas da BBC com vocabulário explicado no contexto.', beginnerFriendly: true, transcriptUrl: 'https://bbc.co.uk', avgDuration: 6, topics: ['Cotidiano', 'Cultura'], isFav: true },
+      { id: 'p2', category: 'podcasts', title: 'All Ears English', description: 'Diálogos naturais sobre cultura americana e fluência real.', beginnerFriendly: true, transcriptUrl: 'https://allearsenglish.com', avgDuration: 18, topics: ['Cotidiano'], isFav: false },
+      { id: 'p3', category: 'podcasts', title: 'Darknet Diaries', description: 'Histórias reais de hackers, segurança digital e investigações.', beginnerFriendly: false, transcriptUrl: 'https://darknetdiaries.com', avgDuration: 52, topics: ['Tecnologia', 'Policial'], isFav: true },
+      { id: 'p4', category: 'podcasts', title: 'Hardcore History', description: 'Episódios longos e imersivos sobre grandes eventos históricos.', beginnerFriendly: false, transcriptUrl: '', avgDuration: 180, topics: ['História'], isFav: false },
+      { id: 'p5', category: 'podcasts', title: 'Stuff You Should Know', description: 'Explicações leves sobre ciência, cultura pop e curiosidades.', beginnerFriendly: false, transcriptUrl: '', avgDuration: 42, topics: ['Ciência', 'Curiosidades'], isFav: false },
+      { id: 'p6', category: 'podcasts', title: 'Culips ESL Podcast', description: 'Inglês falado em ritmo acessível com notas de estudo.', beginnerFriendly: true, transcriptUrl: 'https://culips.com', avgDuration: 15, topics: ['Cotidiano'], isFav: false },
+      { id: 'p7', category: 'podcasts', title: 'Waveform Podcast', description: 'Debates semanais sobre lançamentos de tecnologia e IA.', beginnerFriendly: false, transcriptUrl: '', avgDuration: 65, topics: ['Tecnologia'], isFav: false },
+      { id: 's1', category: 'series', title: 'The Good Place', description: 'Comédia leve com diálogos claros sobre ética e vida após a morte.', beginnerFriendly: true, subtitlesAvailable: true, originalLanguage: 'english', originalLabel: 'Inglês', platform: 'Netflix', topics: ['Humor', 'Fantasia'], isFav: true },
+      { id: 's2', category: 'series', title: 'Dark', description: 'Mistério de viagem no tempo em uma pequena cidade alemã.', beginnerFriendly: false, subtitlesAvailable: true, originalLanguage: 'german', originalLabel: 'Alemão', platform: 'Netflix', topics: ['Suspense', 'Sci-Fi'], isFav: false },
+      { id: 's3', category: 'series', title: 'Friends', description: 'Sitcom clássica com vocabulário cotidiano americano.', beginnerFriendly: true, subtitlesAvailable: true, originalLanguage: 'english', originalLabel: 'Inglês', platform: 'Max', topics: ['Humor', 'Cotidiano'], isFav: false },
+      { id: 's4', category: 'series', title: 'Brooklyn Nine-Nine', description: 'Comédia policial ágil em uma delegacia de Nova York.', beginnerFriendly: false, subtitlesAvailable: true, originalLanguage: 'english', originalLabel: 'Inglês', platform: 'Netflix', topics: ['Humor', 'Policial'], isFav: true },
+      { id: 's5', category: 'series', title: 'La Casa de Papel', description: 'Assalto planejado à Casa da Moeda da Espanha.', beginnerFriendly: false, subtitlesAvailable: true, originalLanguage: 'spanish', originalLabel: 'Espanhol', platform: 'Netflix', topics: ['Ação', 'Policial'], isFav: false },
+      { id: 's6', category: 'series', title: 'Avatar: The Last Airbender', description: 'Animação de aventura com inglês claro e ótima progressão.', beginnerFriendly: true, subtitlesAvailable: false, originalLanguage: 'english', originalLabel: 'Inglês', platform: 'Netflix', topics: ['Ação', 'Fantasia'], isFav: false },
+      { id: 's7', category: 'series', title: 'Severance', description: 'Suspense psicológico sobre memória separada no trabalho.', beginnerFriendly: false, subtitlesAvailable: true, originalLanguage: 'english', originalLabel: 'Inglês', platform: 'Apple TV+', topics: ['Suspense', 'Drama'], isFav: false }
+    ];
+
+    const TABS = [
+      { id: 'youtube', label: 'YouTube', singular: 'canal', plural: 'canais' },
+      { id: 'podcasts', label: 'Podcasts', singular: 'podcast', plural: 'podcasts' },
+      { id: 'series', label: 'Séries', singular: 'título', plural: 'títulos' }
+    ];
+
+    const emptyFilters = () => ({ searchQuery: '', beginner: false, originalAudio: false, subs: false, favs: false, topics: [] });
+    const state = { tab: 'youtube', sort: 'name-asc', filters: emptyFilters(), draft: emptyFilters(), topicSearch: '' };
+
+    const el = (id) => document.getElementById(id);
+    const checkSvg = '<svg class="w-4 h-4 text-purple-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>';
+    const closeMiniSvg = '<svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path d="M18 6 6 18M6 6l12 12"/></svg>';
+
+    function matchesFilters(item, f, ignoreTopics = false) {
+      const q = f.searchQuery.trim().toLowerCase();
+      if (q && !item.title.toLowerCase().includes(q) && !item.description.toLowerCase().includes(q) && !item.topics.some((t) => t.toLowerCase().includes(q))) return false;
+      if (f.beginner && !item.beginnerFriendly) return false;
+      if (f.originalAudio && item.category === 'series' && item.originalLanguage !== 'english') return false;
+      if (f.subs) {
+        if (item.category === 'podcasts' && !item.transcriptUrl) return false;
+        if (item.category !== 'podcasts' && !item.subtitlesAvailable) return false;
+      }
+      if (f.favs && !item.isFav) return false;
+      if (!ignoreTopics && f.topics.length > 0 && !f.topics.some((t) => item.topics.includes(t))) return false;
+      return true;
+    }
+
+    function getSortOptions() {
+      const opts = [
+        { id: 'name-asc', label: 'Nome (A-Z)' },
+        { id: 'name-desc', label: 'Nome (Z-A)' },
+        { id: 'beginner-first', label: 'Iniciantes primeiro' }
+      ];
+      if (state.tab === 'podcasts') opts.push({ id: 'shortest', label: 'Episódios mais curtos' });
+      opts.push({ id: 'favs-first', label: 'Favoritos primeiro' });
+      return opts;
+    }
+
+    function sortItems(list) {
+      return [...list].sort((a, b) => {
+        if (state.sort === 'favs-first' && a.isFav !== b.isFav) return (b.isFav ? 1 : 0) - (a.isFav ? 1 : 0);
+        if (state.sort === 'beginner-first' && a.beginnerFriendly !== b.beginnerFriendly) return (b.beginnerFriendly ? 1 : 0) - (a.beginnerFriendly ? 1 : 0);
+        if (state.sort === 'shortest' && state.tab === 'podcasts') return (a.avgDuration || 999) - (b.avgDuration || 999);
+        if (state.tab === 'series' && state.sort === 'name-asc') {
+          const ao = a.originalLanguage === 'english' ? 1 : 0;
+          const bo = b.originalLanguage === 'english' ? 1 : 0;
+          if (bo !== ao) return bo - ao;
+        }
+        return state.sort === 'name-desc' ? b.title.localeCompare(a.title) : a.title.localeCompare(b.title);
+      });
+    }
+
+    function countActiveFilters(f) {
+      return (f.beginner ? 1 : 0) + (f.originalAudio ? 1 : 0) + (f.subs ? 1 : 0) + (f.favs ? 1 : 0) + f.topics.length;
+    }
+
+    function render() {
+      const tabItems = ITEMS.filter((i) => i.category === state.tab);
+      const filtered = sortItems(tabItems.filter((i) => matchesFilters(i, state.filters)));
+      const tabMeta = TABS.find((t) => t.id === state.tab);
+
+      el('tabs-nav').innerHTML = TABS.map((t) => {
+        const active = t.id === state.tab;
+        return `<button type="button" data-tab="${t.id}" class="py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-colors ${active ? 'text-zinc-100 border-purple-500 font-semibold' : 'text-zinc-400 border-transparent hover:text-zinc-200'}">${t.label}</button>`;
+      }).join('');
+
+      el('list-heading').textContent = tabMeta.label;
+      el('list-count').textContent = `${filtered.length} ${filtered.length === 1 ? tabMeta.singular : tabMeta.plural}`;
+
+      const activeCount = countActiveFilters(state.filters);
+      el('btn-filter').className = `h-10 px-3 rounded-lg border text-sm font-medium flex items-center justify-center gap-2 transition-colors ${activeCount > 0 ? 'border-purple-700/60 bg-purple-950/30 text-zinc-100' : 'border-white/[0.08] bg-transparent text-zinc-300'}`;
+      el('filter-badge').textContent = activeCount;
+      el('filter-badge').classList.toggle('hidden', activeCount === 0);
+
+      const nonDefaultSort = state.sort !== 'name-asc';
+      el('btn-sort').className = `h-10 px-3 rounded-lg border text-sm font-medium flex items-center justify-center gap-2 transition-colors ${nonDefaultSort ? 'border-purple-700/60 bg-purple-950/30 text-zinc-100' : 'border-white/[0.08] bg-transparent text-zinc-300'}`;
+      el('sort-dot').classList.toggle('hidden', !nonDefaultSort);
+
+      const chips = [];
+      if (state.filters.beginner) chips.push({ key: 'beginner', label: 'Iniciante', cls: 'border-emerald-700/60 text-emerald-300' });
+      if (state.filters.originalAudio && state.tab === 'series') chips.push({ key: 'originalAudio', label: 'Áudio Original', cls: 'border-emerald-700/60 text-emerald-300' });
+      if (state.filters.subs) chips.push({ key: 'subs', label: state.tab === 'podcasts' ? 'Com transcrição' : 'Com legendas', cls: 'border-purple-700/60 text-purple-200' });
+      if (state.filters.favs) chips.push({ key: 'favs', label: 'Favoritos', cls: 'border-rose-800/60 text-rose-200' });
+      state.filters.topics.forEach((t) => chips.push({ key: 'topic', value: t, label: t, cls: 'border-zinc-700 text-zinc-200' }));
+
+      const chipsRow = el('active-chips-row');
+      if (chips.length > 0) {
+        chipsRow.classList.remove('hidden');
+        chipsRow.classList.add('flex');
+        chipsRow.innerHTML = chips.map((c) => `<button type="button" data-remove-key="${c.key}" data-remove-val="${c.value || ''}" class="h-8 px-2.5 rounded-lg bg-transparent border ${c.cls} text-xs font-medium inline-flex items-center gap-1.5 whitespace-nowrap shrink-0"><span>${c.label}</span>${closeMiniSvg}</button>`).join('') +
+          `<button id="chips-clear-all" type="button" class="text-sm font-semibold text-purple-400 px-2 py-1 whitespace-nowrap shrink-0">Limpar</button>`;
+      } else {
+        chipsRow.classList.add('hidden');
+        chipsRow.classList.remove('flex');
+        chipsRow.innerHTML = '';
+      }
+
+      if (filtered.length === 0) {
+        el('cards-list').innerHTML = `<div class="bg-[#111114] border border-zinc-800 rounded-2xl p-6 text-center space-y-3"><p class="text-sm font-semibold text-zinc-200">Nenhum resultado encontrado</p><p class="text-[13px] text-zinc-400">Ajuste a busca ou limpe os filtros ativos.</p><button id="empty-reset-btn" type="button" class="h-10 px-4 rounded-xl bg-purple-600 text-white text-sm font-semibold">Limpar filtros</button></div>`;
+      } else {
+        el('cards-list').innerHTML = filtered.map((item) => {
+          const isDubbed = item.category === 'series' && item.originalLanguage !== 'english';
+          return `<article class="bg-[#111114] border border-zinc-800 rounded-2xl p-5 space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="text-[15px] font-bold tracking-[-0.015em] text-zinc-100">${item.title}</h3>
+                ${item.category === 'series' ? `<p class="text-xs text-zinc-400 mt-0.5">${item.platform}${isDubbed ? ` · <span class="text-amber-300">Original em ${item.originalLabel}</span>` : ''}</p>` : ''}
+              </div>
+              <button type="button" data-fav-id="${item.id}" aria-label="Favoritar" class="w-10 h-10 -mr-2 -mt-1 rounded-xl flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 ${item.isFav ? 'fill-rose-500 text-rose-500' : 'text-zinc-500'}" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </button>
+            </div>
+            <p class="text-[13px] leading-relaxed text-zinc-300">${item.description}</p>
+            <div class="flex flex-wrap items-center gap-1.5">
+              ${item.beginnerFriendly ? '<span class="text-xs font-medium px-2.5 py-1 rounded-md bg-[#152319] text-emerald-300 border border-emerald-800/40">Iniciante</span>' : ''}
+              ${item.category !== 'podcasts' && item.subtitlesAvailable ? '<span class="text-xs font-medium px-2.5 py-1 rounded-md bg-[#18181b] text-zinc-300 border border-zinc-700/50">Com legendas</span>' : ''}
+              ${item.category === 'podcasts' && item.transcriptUrl ? '<span class="text-xs font-medium px-2.5 py-1 rounded-md bg-[#18181b] text-purple-300 border border-purple-700/40">Transcrição</span>' : ''}
+              ${item.category === 'podcasts' && item.avgDuration ? `<span class="text-xs font-medium px-2.5 py-1 rounded-md bg-[#18181b] text-zinc-300 border border-zinc-700/50">~${item.avgDuration} min</span>` : ''}
+              ${item.topics.map((t) => `<span class="text-xs font-medium px-2.5 py-1 rounded-md bg-[#18181b] text-zinc-300 border border-zinc-700/50">${t}</span>`).join('')}
+            </div>
+          </article>`;
+        }).join('');
+      }
+    }
+
+    function renderSortSheet() {
+      el('sort-options').innerHTML = getSortOptions().map((o) => {
+        const active = state.sort === o.id;
+        return `<button type="button" data-sort-id="${o.id}" class="w-full min-h-[48px] px-3.5 rounded-xl text-sm font-medium flex items-center justify-between transition-colors ${active ? 'bg-zinc-800/80 text-zinc-100 font-semibold' : 'text-zinc-300 hover:bg-zinc-800/40'}"><span>${o.label}</span>${active ? checkSvg : ''}</button>`;
+      }).join('');
+    }
+
+    function renderFilterSheet() {
+      const d = state.draft;
+      const tabItems = ITEMS.filter((i) => i.category === state.tab);
+      const quickDefs = [
+        { key: 'beginner', label: 'Para iniciantes', cls: 'bg-[#152319] text-emerald-300 border-emerald-700/60' },
+        ...(state.tab === 'series' ? [{ key: 'originalAudio', label: 'Apenas Áudio Original', cls: 'bg-[#152319] text-emerald-300 border-emerald-700/60' }] : []),
+        { key: 'subs', label: state.tab === 'podcasts' ? 'Com transcrição' : 'Com legendas', cls: 'bg-purple-950/40 text-purple-200 border-purple-700/60' },
+        { key: 'favs', label: 'Favoritos', cls: 'bg-rose-950/40 text-rose-200 border-rose-800/60' }
+      ];
+      el('draft-quick-toggles').innerHTML = quickDefs.map((q) => {
+        const on = d[q.key];
+        return `<button type="button" data-draft-toggle="${q.key}" class="h-9 px-3.5 rounded-lg border text-sm font-medium transition-colors ${on ? q.cls : 'border-white/[0.08] bg-transparent text-zinc-300'}">${q.label}</button>`;
+      }).join('');
+
+      const baseItems = tabItems.filter((i) => matchesFilters(i, { ...d, searchQuery: state.filters.searchQuery }, true));
+      const allTopics = Array.from(new Set(tabItems.flatMap((i) => i.topics))).sort((a, b) => a.localeCompare(b));
+      const tq = state.topicSearch.trim().toLowerCase();
+      const visibleTopics = allTopics.filter((t) => !tq || t.toLowerCase().includes(tq));
+      const counts = Object.fromEntries(allTopics.map((t) => [t, baseItems.filter((i) => i.topics.includes(t)).length]));
+      visibleTopics.sort((a, b) => ((counts[b] > 0 ? 1 : 0) - (counts[a] > 0 ? 1 : 0)) || a.localeCompare(b));
+
+      el('draft-topics-list').innerHTML = visibleTopics.length === 0
+        ? '<p class="py-6 text-center text-sm text-zinc-400">Nenhuma categoria encontrada</p>'
+        : visibleTopics.map((t) => {
+            const selected = d.topics.includes(t);
+            const cnt = counts[t];
+            return `<button type="button" data-draft-topic="${t}" class="w-full min-h-[44px] px-3.5 rounded-xl text-sm font-medium flex items-center justify-between transition-colors ${selected ? 'bg-zinc-800/70 text-zinc-100 font-semibold' : 'text-zinc-300 hover:bg-white/[0.04]'} ${cnt === 0 && !selected ? 'opacity-40' : ''}">
+              <span>${t} <span class="text-zinc-400 font-normal">(${cnt})</span></span>
+              ${selected ? checkSvg : '<span class="w-4 h-4"></span>'}
+            </button>`;
+          }).join('');
+
+      const draftMatchCount = tabItems.filter((i) => matchesFilters(i, { ...d, searchQuery: state.filters.searchQuery })).length;
+      const tabMeta = TABS.find((t) => t.id === state.tab);
+      const cta = el('apply-filters-btn');
+      if (draftMatchCount === 0) {
+        cta.textContent = 'Nenhum resultado — Limpar filtros';
+        cta.dataset.zero = '1';
+      } else {
+        cta.textContent = `Ver ${draftMatchCount} ${draftMatchCount === 1 ? tabMeta.singular : tabMeta.plural}`;
+        cta.dataset.zero = '0';
+      }
+    }
+
+    function openSheet(id) { el(id).classList.remove('hidden'); el(id).classList.add('flex'); }
+    function closeSheet(id) { el(id).classList.add('hidden'); el(id).classList.remove('flex'); }
+
+    el('tabs-nav').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-tab]');
+      if (!btn) return;
+      state.tab = btn.dataset.tab;
+      if (state.tab !== 'podcasts' && state.sort === 'shortest') state.sort = 'name-asc';
+      if (state.tab !== 'series') state.filters.originalAudio = false;
+      render();
+    });
+
+    const mainSearch = el('main-search');
+    mainSearch.addEventListener('input', () => {
+      state.filters.searchQuery = mainSearch.value;
+      el('clear-search-btn').classList.toggle('hidden', !mainSearch.value);
+      el('clear-search-btn').classList.toggle('flex', Boolean(mainSearch.value));
+      render();
+    });
+    mainSearch.addEventListener('keydown', (e) => { if (e.key === 'Enter') mainSearch.blur(); });
+    el('clear-search-btn').addEventListener('click', () => {
+      mainSearch.value = '';
+      state.filters.searchQuery = '';
+      el('clear-search-btn').classList.add('hidden');
+      el('clear-search-btn').classList.remove('flex');
+      mainSearch.focus();
+      render();
+    });
+
+    el('btn-sort').addEventListener('click', () => { renderSortSheet(); openSheet('sort-backdrop'); });
+    el('close-sort-btn').addEventListener('click', () => closeSheet('sort-backdrop'));
+    el('sort-backdrop').addEventListener('click', (e) => { if (e.target === el('sort-backdrop')) closeSheet('sort-backdrop'); });
+    el('sort-options').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-sort-id]');
+      if (!btn) return;
+      state.sort = btn.dataset.sortId;
+      closeSheet('sort-backdrop');
+      render();
+    });
+
+    el('btn-filter').addEventListener('click', () => {
+      state.draft = { ...state.filters, topics: [...state.filters.topics] };
+      state.topicSearch = '';
+      el('topic-search').value = '';
+      el('clear-topic-search').classList.add('hidden');
+      renderFilterSheet();
+      openSheet('filter-backdrop');
+    });
+    el('filter-backdrop').addEventListener('click', (e) => { if (e.target === el('filter-backdrop')) closeSheet('filter-backdrop'); });
+    el('draft-clear-btn').addEventListener('click', () => {
+      state.draft = emptyFilters();
+      state.draft.searchQuery = state.filters.searchQuery;
+      renderFilterSheet();
+    });
+    el('draft-quick-toggles').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-draft-toggle]');
+      if (!btn) return;
+      state.draft[btn.dataset.draftToggle] = !state.draft[btn.dataset.draftToggle];
+      renderFilterSheet();
+    });
+    el('draft-topics-list').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-draft-topic]');
+      if (!btn) return;
+      const t = btn.dataset.draftTopic;
+      state.draft.topics = state.draft.topics.includes(t) ? state.draft.topics.filter((x) => x !== t) : [...state.draft.topics, t];
+      renderFilterSheet();
+    });
+    el('topic-search').addEventListener('input', (e) => {
+      state.topicSearch = e.target.value;
+      el('clear-topic-search').classList.toggle('hidden', !state.topicSearch);
+      el('clear-topic-search').classList.toggle('flex', Boolean(state.topicSearch));
+      renderFilterSheet();
+    });
+    el('clear-topic-search').addEventListener('click', () => {
+      state.topicSearch = '';
+      el('topic-search').value = '';
+      el('clear-topic-search').classList.add('hidden');
+      el('clear-topic-search').classList.remove('flex');
+      renderFilterSheet();
+    });
+    el('apply-filters-btn').addEventListener('click', () => {
+      if (el('apply-filters-btn').dataset.zero === '1') {
+        state.draft = emptyFilters();
+        renderFilterSheet();
+        return;
+      }
+      state.filters = { ...state.draft, searchQuery: state.filters.searchQuery, topics: [...state.draft.topics] };
+      closeSheet('filter-backdrop');
+      render();
+    });
+
+    el('active-chips-row').addEventListener('click', (e) => {
+      if (e.target.closest('#chips-clear-all')) {
+        state.filters = { ...emptyFilters(), searchQuery: state.filters.searchQuery };
+        render();
+        return;
+      }
+      const chip = e.target.closest('[data-remove-key]');
+      if (!chip) return;
+      const { removeKey, removeVal } = chip.dataset;
+      if (removeKey === 'topic') state.filters.topics = state.filters.topics.filter((t) => t !== removeVal);
+      else state.filters[removeKey] = false;
+      render();
+    });
+
+    el('cards-list').addEventListener('click', (e) => {
+      if (e.target.closest('#empty-reset-btn')) {
+        mainSearch.value = '';
+        state.filters = emptyFilters();
+        el('clear-search-btn').classList.add('hidden');
+        render();
+        return;
+      }
+      const favBtn = e.target.closest('[data-fav-id]');
+      if (!favBtn) return;
+      const item = ITEMS.find((i) => i.id === favBtn.dataset.favId);
+      if (item) { item.isFav = !item.isFav; render(); }
+    });
+
+    render();
+  </script>
+</body>
+</html>

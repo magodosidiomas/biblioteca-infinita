@@ -1,10 +1,10 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo } from 'react';
 import { ExternalLink, Clock } from 'lucide-react';
 import type { ChannelItem, MediaCategory } from '../../types/content';
 import { CHANNELS } from '../../data/channels';
-import { INITIAL_LANGS, LANG_STORAGE_KEY, type LanguageItem } from '../../constants/languages';
+import { INITIAL_LANGS, LANG_STORAGE_KEY, inferPlatformFromUrl, type LanguageItem } from '../../constants/languages';
 import { ALL_CANONICAL_TAGS, resolveTag } from '../../constants/tags';
-import { SeriesMovieCard, inferPlatformFromUrl } from '../SeriesMovieCard';
+import { SeriesMovieCard } from '../SeriesMovieCard';
 import { PronunciaVideoCard } from '../PronunciaVideoCard';
 import { formatDurationDisplay } from '../../utils/duration';
 
@@ -77,12 +77,6 @@ export const AdminNewContent: React.FC<AdminNewContentProps> = ({
     return INITIAL_LANGS;
   });
   const [selectedLanguage, setSelectedLanguage] = useState<string>(defaultLanguage);
-
-  useEffect(() => {
-    if (!isLoaded) {
-      setSelectedLanguage(defaultLanguage);
-    }
-  }, [defaultLanguage, isLoaded]);
 
   const allAvailableTags = useMemo(() => {
     const set = new Set<string>(ALL_CANONICAL_TAGS);

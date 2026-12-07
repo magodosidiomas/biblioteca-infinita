@@ -2,6 +2,10 @@ import * as React from "react"
 import { Drawer as DrawerPrimitive } from "vaul"
 import { cn } from "@/lib/utils"
 
+let pendingProgrammaticBacks = 0;
+
+type TaggedPopStateEvent = PopStateEvent & { __sheetCleanup?: boolean };
+
 const Sheet = ({
   open,
   onOpenChange,
@@ -10,27 +14,41 @@ const Sheet = ({
   ...props
 }: React.ComponentProps<typeof DrawerPrimitive.Root>) => {
   const hasPushedHistoryRef = React.useRef(false);
+  const onOpenChangeRef = React.useRef(onOpenChange);
 
   React.useEffect(() => {
-    if (open) {
-      window.history.pushState({ sheetOpen: true }, '');
-      hasPushedHistoryRef.current = true;
+    onOpenChangeRef.current = onOpenChange;
+  });
 
-      const handlePopState = () => {
+  React.useEffect(() => {
+    if (!open) return;
+
+    window.history.pushState({ sheetOpen: true }, '');
+    hasPushedHistoryRef.current = true;
+
+    const handlePopState = (event: PopStateEvent) => {
+      if ((event as TaggedPopStateEvent).__sheetCleanup) return;
+      hasPushedHistoryRef.current = false;
+      onOpenChangeRef.current?.(false);
+    };
+
+    window.addEventListener('popstate', handlePopState);
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      if (hasPushedHistoryRef.current) {
         hasPushedHistoryRef.current = false;
-        onOpenChange?.(false);
-      };
-
-      window.addEventListener('popstate', handlePopState);
-      return () => {
-        window.removeEventListener('popstate', handlePopState);
-        if (hasPushedHistoryRef.current) {
-          hasPushedHistoryRef.current = false;
-          window.history.back();
-        }
-      };
-    }
-  }, [open, onOpenChange]);
+        pendingProgrammaticBacks++;
+        const tagCleanupPop = (event: PopStateEvent) => {
+          if (pendingProgrammaticBacks > 0) {
+            pendingProgrammaticBacks--;
+            (event as TaggedPopStateEvent).__sheetCleanup = true;
+          }
+        };
+        window.addEventListener('popstate', tagCleanupPop, { once: true, capture: true });
+        window.history.back();
+      }
+    };
+  }, [open]);
 
   return (
     <DrawerPrimitive.Root

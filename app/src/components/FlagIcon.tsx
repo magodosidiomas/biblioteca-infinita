@@ -2,7 +2,7 @@ import React from 'react';
 import * as Flags from 'country-flag-icons/react/3x2';
 import { Globe } from 'lucide-react';
 
-export const LANGUAGE_COUNTRY_MAP: Record<string, string> = {
+const LANGUAGE_COUNTRY_MAP: Record<string, string> = {
   english: 'US',
   german: 'DE',
   french: 'FR',
@@ -37,7 +37,7 @@ export const LANGUAGE_COUNTRY_MAP: Record<string, string> = {
 /**
  * Extracts 2-letter ISO country code from a Unicode flag emoji (e.g. 🇺🇸 -> US)
  */
-export function emojiToCountryCode(emoji: string): string | null {
+function emojiToCountryCode(emoji: string): string | null {
   if (!emoji) return null;
   const chars = [...emoji];
   if (chars.length === 2) {

@@ -174,6 +174,7 @@ export const AdminPage: React.FC = () => {
 
         {currentView === 'new' && (
           <AdminNewContent
+            key={selectedLanguage}
             onSave={handleSave}
             onCancel={() => setCurrentView('content')}
             existingChannels={channels}

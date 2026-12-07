@@ -1,6 +1,7 @@
 import React from 'react';
 import { ExternalLink, Heart } from 'lucide-react';
 import type { ChannelItem } from '../types/content';
+import { LANG_LABELS, normalizeLangKey, inferPlatformFromUrl } from '../constants/languages';
 
 interface SeriesMovieCardProps {
   channel: ChannelItem;
@@ -8,64 +9,6 @@ interface SeriesMovieCardProps {
   onToggleFavorite?: (id: string) => void;
   onEdit?: (channel: ChannelItem) => void;
   isPreview?: boolean;
-}
-
-const LANG_LABELS: Record<string, string> = {
-  english: 'Inglês',
-  german: 'Alemão',
-  french: 'Francês',
-  spanish: 'Espanhol',
-  italian: 'Italiano',
-  russian: 'Russo',
-  japanese: 'Japonês',
-  portuguese: 'Português',
-  polish: 'Polonês',
-  ukrainian: 'Ucraniano',
-  arabic: 'Árabe',
-  latin: 'Latim',
-  korean: 'Coreano',
-  chinese: 'Mandarim',
-  dutch: 'Holandês',
-  swedish: 'Sueco',
-  norwegian: 'Norueguês',
-  danish: 'Dinamarquês',
-  finnish: 'Finlandês',
-  turkish: 'Turco',
-  greek: 'Grego',
-  hebrew: 'Hebraico',
-  hindi: 'Hindi',
-  vietnamese: 'Vietnamita',
-  thai: 'Tailandês',
-  indonesian: 'Indonésio',
-  czech: 'Tcheco',
-  hungarian: 'Húngaro',
-  romanian: 'Romeno',
-};
-
-const LABEL_TO_KEY: Record<string, string> = Object.fromEntries(
-  Object.entries(LANG_LABELS).flatMap(([k, v]) => [
-    [k, k],
-    [v.toLowerCase(), k],
-    [v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), k],
-  ])
-);
-
-export function normalizeLangKey(raw?: string | null, fallback = 'english'): string {
-  if (!raw) return fallback;
-  const clean = raw.toLowerCase().trim();
-  const ascii = clean.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  return LABEL_TO_KEY[clean] || LABEL_TO_KEY[ascii] || clean;
-}
-
-export function inferPlatformFromUrl(url: string, explicitPlatform?: string | null): string {
-  if (explicitPlatform && explicitPlatform.trim()) return explicitPlatform.trim();
-  const u = (url || '').toLowerCase();
-  if (u.includes('youtube.com') || u.includes('youtu.be')) return 'YouTube';
-  if (u.includes('disneyplus.com')) return 'Disney+';
-  if (u.includes('primevideo.com') || u.includes('amazon.com')) return 'Prime Video';
-  if (u.includes('tv.apple.com')) return 'Apple TV+';
-  if (u.includes('max.com') || u.includes('hbomax.com')) return 'Max';
-  return 'Netflix';
 }
 
 export const SeriesMovieCard: React.FC<SeriesMovieCardProps> = ({
@@ -145,7 +88,8 @@ export const SeriesMovieCard: React.FC<SeriesMovieCardProps> = ({
               onToggleFavorite(channel.id);
             }}
             title={isFavorite ? 'Desfavoritar' : 'Favoritar'}
-            className="w-9 h-9 rounded-lg bg-zinc-950/80 hover:bg-zinc-900 backdrop-blur-md border border-white/15 flex items-center justify-center transition-all active:scale-95 cursor-pointer"
+            aria-label={isFavorite ? 'Desfavoritar' : 'Favoritar'}
+            className="w-11 h-11 md:w-9 md:h-9 rounded-lg bg-zinc-950/80 hover:bg-zinc-900 backdrop-blur-md border border-white/15 flex items-center justify-center transition-all active:scale-95 cursor-pointer"
           >
             <Heart
               className={`w-[18px] h-[18px] transition-colors ${
@@ -164,7 +108,7 @@ export const SeriesMovieCard: React.FC<SeriesMovieCardProps> = ({
               e.stopPropagation();
               onEdit(channel);
             }}
-            className="opacity-0 group-hover:opacity-100 transition-opacity bg-zinc-950/85 hover:bg-zinc-900 backdrop-blur-md border border-white/20 rounded-md px-2.5 py-1 text-xs font-medium text-zinc-200 cursor-pointer"
+            className="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity bg-zinc-950/85 hover:bg-zinc-900 backdrop-blur-md border border-white/20 rounded-md px-3 py-1.5 md:px-2.5 md:py-1 text-xs font-medium text-zinc-200 cursor-pointer"
           >
             Editar
           </button>

@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect, useMemo } from 'react';
+import React, { useState, useRef, useMemo } from 'react';
 import { Search, X, Check } from 'lucide-react';
 import { Sheet, SheetContent } from './ui/sheet';
 
@@ -19,12 +19,6 @@ export const CategorySheet: React.FC<CategorySheetProps> = ({
 }) => {
   const [search, setSearch] = useState('');
   const searchInputRef = useRef<HTMLInputElement>(null);
-
-  useEffect(() => {
-    if (!isOpen) {
-      setSearch('');
-    }
-  }, [isOpen]);
 
   const filteredTopics = useMemo(() => {
     const q = search.toLowerCase().trim();
@@ -48,8 +42,13 @@ export const CategorySheet: React.FC<CategorySheetProps> = ({
     onChange([]);
   };
 
+  const handleClose = () => {
+    setSearch('');
+    onClose();
+  };
+
   return (
-    <Sheet open={isOpen} onOpenChange={(open) => !open && onClose()}>
+    <Sheet open={isOpen} onOpenChange={(open) => !open && handleClose()}>
       <SheetContent className="!h-[85dvh] min-h-[75dvh] max-h-[88dvh] p-5 bg-[#121215] border-t border-zinc-800 rounded-t-[24px] flex flex-col">
         {/* Cabeçalho Limpo: Título direto e Ação com Respiro Perfeito */}
         <div className="flex items-center justify-between px-1 mb-3 shrink-0">
@@ -154,7 +153,7 @@ export const CategorySheet: React.FC<CategorySheetProps> = ({
         <div className="pt-3 mt-auto shrink-0">
           <button
             type="button"
-            onClick={onClose}
+            onClick={handleClose}
             className="w-full h-11 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-sm font-semibold transition-colors cursor-pointer flex items-center justify-center gap-2 shadow-lg shadow-purple-950/40"
           >
             <span>Ver resultados</span>
