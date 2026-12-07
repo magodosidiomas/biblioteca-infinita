@@ -15,6 +15,12 @@
   - Sincronização automática em todas as rotas do Admin Dev Plugin ([`app/vite-admin-plugin.ts`](app/vite-admin-plugin.ts): `save-content`, `delete-content`, `refresh-avatar`, `regenerate-metadata`, `bulk-delete`, `bulk-move`) e via CLI ([`scripts/ingest.js`](scripts/ingest.js) e [`scripts/sync-channels.js`](scripts/sync-channels.js)).
 - [x] **Quality Gate Automatizado (`validate:catalog`):**
   - [`scripts/validate-catalog.js`](scripts/validate-catalog.js) valida paridade 1:1 entre `content.json` e `channels.ts`, audita descrições contra AI slop e valida todas as tags contra o dicionário canônico ([`app/src/constants/tags.ts`](app/src/constants/tags.ts)). Executado automaticamente antes de `npm run build`.
+- [x] **Faxina Arquitetural & Otimização da Codebase:**
+  - `scripts/` enxuto contendo apenas os 3 scripts canônicos (`sync-channels.js`, `validate-catalog.js`, `ingest.js`); 50 scripts descartáveis movidos para `_archive/legacy-scripts/`.
+  - Backups redundantes de `app/src/data/` arquivados em `_archive/data-backups/` (mantendo em `app/src/data/` apenas `content.json`, `channels.ts`, `channels.json` e `content.full_multilingual_backup.json`).
+  - Removidos boilerplate e arquivos mortos de `app/src/` (`App.css`, `assets/`, `constants/content.ts` e componentes UI órfãos).
+  - Dual-sync unificado em `syncChannelsFromData` (`scripts/sync-channels.js` reutilizado por `scripts/ingest.js`) e `vite-admin-plugin.ts` saneado.
+  - Zero avisos no `oxlint` (helpers extraídos para `constants/languages.ts`, remoção de `setState` síncrono em `useEffect` e substituição de textos soltos no Admin por ícones `lucide-react`) e zero avisos no `validate:catalog` (667 itens sincronizados; `extr@ English` movido para `english.Séries`).
 
 ### Front-end do Aluno (`http://localhost:5173/`)
 - [x] **Navegação Horizontal Escalável & Seletor de Idioma:** [`Header.tsx`](app/src/components/Header.tsx) com abas dinâmicas (oculta categorias com 0 itens para o idioma selecionado) e seletor de idiomas ativos à direita.
@@ -22,7 +28,7 @@
 - [x] **Persistência Canônica de Idiomas (Admin ➔ Disco/`languages.ts`):**
   - Endpoints `/api/save-languages` e `/api/get-languages` criados em [`app/vite-admin-plugin.ts`](app/vite-admin-plugin.ts).
   - Toggles e adições no painel Admin salvam diretamente no arquivo [`app/src/constants/languages.ts`](app/src/constants/languages.ts), eliminando o descompasso entre browsers e garantindo que o build de produção espelhe exatamente o que o admin configurou.
-  - Idiomas ativos padronizados no disco para os 5 idiomas com catálogo verificado: **Inglês, Alemão, Francês, Italiano e Russo**. Demais idiomas (Espanhol, Japonês, etc.) definidos como `active: false` até o povoamento de canais.
+  - Idiomas ativos padronizados no disco para os **6 idiomas ativos**: **Inglês, Alemão, Francês, Italiano, Espanhol e Russo**. Demais idiomas (Japonês, Português, etc.) definidos como `active: false` até o povoamento de canais.
   - Fallback automático: se um idioma for desativado, o front-end migra automaticamente para o primeiro idioma ativo.
 - [x] **Aba `Pronúncia` (Subheaders `Vídeos` e `Guias & Recursos` + Thumbs 16:9):** [`PronunciaVideoCard.tsx`](app/src/components/PronunciaVideoCard.tsx) + [`App.tsx`](app/src/App.tsx) aprovados via [`previews/preview-pronuncia-recursos.html`](previews/preview-pronuncia-recursos.html) — divide a aba em dois subheaders (`Vídeos` com thumbnail 16:9 do YouTube, nome do canal, título e descrição; `Guias & Recursos` para artigos, sites e aplicativos), com filtros rápidos `Vídeos`, `Artigos`, `Sites`, `Apps` na [`FilterBar.tsx`](app/src/components/FilterBar.tsx) e suporte completo no Admin para salvar vídeos individuais do YouTube sem convertê-los para canal quando a categoria é `Pronúncia`.
 - [x] **Smart Auto-Hide Unificado & Bottom Sheet de Categorias no Mobile:**
@@ -39,6 +45,7 @@
 - [x] **Barra de Filtros Contextual:** [`FilterBar.tsx`](app/src/components/FilterBar.tsx) + [`CategoryCombobox.tsx`](app/src/components/CategoryCombobox.tsx) com busca, toggle `Para iniciantes` (oculto em Professores), toggle contextual `Legendas` (`YouTube`, `Séries`, `Filmes`) / `Com transcrição` (`Podcasts`), `Favoritos` e ordenação.
 - [x] **Card 4A (YouTube, Professores e Podcasts):** [`ChannelCard.tsx`](app/src/components/ChannelCard.tsx) com avatar circular + fallback tipográfico, botão de favoritar, bio em 3 linhas, badges (`Iniciante`, `Legendado`, link clicável `Transcrição` para podcasts), tags atômicas e duração média (`Episódios de ~30 min`).
 - [x] **Card de Pôster Vertical 2:3 (`Séries` e `Filmes`):** [`SeriesMovieCard.tsx`](app/src/components/SeriesMovieCard.tsx) aprovado via [`previews/preview-series-filmes.html`](previews/preview-series-filmes.html) — grid de 3 colunas no desktop, sem sinopse no card, pill da plataforma no topo esquerdo, gradiente inferior escuro, subtítulo editorial com gêneros separados por `·` + aviso `Original em [Idioma]` quando dublado, e linha única de badges (`Iniciante`, `Áudio Original` / `Dublado`, `Legendado [CC]`).
+- [x] **App Switcher do Ecossistema ("Outras ferramentas"):** [`AppSwitcher.tsx`](app/src/components/AppSwitcher.tsx) + [`EcosystemIcons.tsx`](app/src/components/icons/EcosystemIcons.tsx) integrados ao [`Header.tsx`](app/src/components/Header.tsx) com popover no desktop (`>= 768px`) e bottom sheet nativo no mobile (`< 768px`), conectando a Biblioteca ao **Leitor de idiomas** (`https://language-reader.pages.dev`) e ao **Imerso** (`https://imerso.pages.dev`).
 
 ### Deploy & Infraestrutura (Cloudflare Pages)
 - [x] **Bandeiras em SVG Vetoriais (`country-flag-icons`):**
@@ -92,11 +99,15 @@
   - Idioma `russian` ativado em [`languages.ts`](app/src/constants/languages.ts) (`active: true`).
   - Restaurados e filtrados 13 canais verificados do backup histórico + adicionados 18 novos canais nativos e de *comprehensible input* (total de 36 canais na aba `YouTube`), cobrindo Ciência, História, Tecnologia, Documentários, Entrevistas, Gastronomia, Games, Vlogs e `Materiais Adaptados` (`Easy Russian`, `Tania Klimova - Russian Podcast`, `Comprehensible Russian`, `Sergey Storyteller`, `Inhale Russian`).
   - Metadados oficiais verbatim e avatares extraídos do YouTube, tags 100% canônicas e sincronização completa em `content.json`, `channels.ts` e `channels.json`.
+- [x] **Curadoria Completa & Ingestão de Espanhol (`115 itens`), Filtro NSFW e Mapeamento de Sotaques (`accent`):**
+  - Povoamento completo de Espanhol: `YouTube` (34 canais), `Professores` (8 canais), `Podcasts` (14 programas), `Séries` (58 títulos: 11 originais em espanhol + 47 dubladas) e `Sites` (1 item).
+  - **Filtro NSFW (sem sexo/nudez explícita, mantendo crime/violência):** Ingeridas 9 séries originais em espanhol na Netflix (*Berlín*, *Cien años de soledad*, *Club de Cuervos*, *El caso Asunta*, *El Eternauta*, *El Marginal*, *El Reino*, *Entrevías*, *Paquita Salas*), descartadas 8 séries com sexo/nudez forte (*Élite*, *Vis a Vis*, *Valeria*, *Machos Alfa*, *El inocente*, *Pálpito*, *La Casa de las Flores*, *Respira*) e removida *Girls From Ipanema* do catálogo geral.
+  - **Sotaques Mapeados (`accent`):** Campo `accent` preenchido nos 68 conteúdos nativos de Espanhol (`Espanha`, `México`, `Argentina`, `Colômbia`, `Latino-americano`, `Múltiplos`) em `content.json` e `channels.ts`, reservado nos dados sem exibição na UI por enquanto.
 
 ---
 
 ## 🔒 Decisões de Produto Fechadas (Não Reabrir sem Solicitação)
-1. **Sem Campo de Sotaque (`accent`):** Descartado para evitar overhead de manutenção.
+1. **Campo `accent` Reservado nos Dados (Sem Exibição na UI):** Mantido no schema (`content.json` / `channels.ts`) e mapeado para Espanhol para uso futuro, sem exibir badge nos cards no momento.
 2. **Sem Tag "Iniciante" para Professores:** Professores é uma categoria separada; o toggle `Iniciante` fica desabilitado quando o formato é `Professor`.
 3. **Pôster 2:3 para `Séries` e `Filmes` (Sem Sinopse e Sem Classificação Indicativa `12+`):** Abas separadas (`Séries` | `Filmes`), sinopse reservada ao site externo, gêneros como subtítulo separado por `·`, detecção automática de áudio original vs. dublado (`Original em ...`) e badge `Legendado [CC]`.
 4. **Migração de Conteúdo Legado sob Demanda:** Os conteúdos antigos arquivados em `content.full_multilingual_backup.json` serão convertidos/importados para o modelo novo apenas quando solicitado por idioma/categoria no lançamento.
@@ -108,10 +119,19 @@
 ## 🚦 Próximos Passos (Em Aberto)
 
 ### 🔴 P0 — Ajustes Finais de Interface
-- [ ] **Adaptações Mobile & Responsividade:** Revisão fina da experiência no celular (toque, padding dos pôsteres 2:3, gaveta de edição, sticky nav e filtros sem quebra de layout em telas pequenas). Após fechar isso, o front-end fica 100% concluído e o projeto entra em modo puro de povoamento ("adding stuff").
+- [x] **Adaptações Mobile & Responsividade:** Revisão e validação completa em viewport mobile (`375×812`) concluídas:
+  - Destravado `position: sticky` no scroll para cima trocando `overflow-x: hidden` por `overflow-x: clip` em [`index.css`](app/src/index.css) e [`App.tsx`](app/src/App.tsx).
+  - **Filtro & Ordenação Mobile Padrão E-commerce (Opção B — Renner/C&A):** Aprovado via [`previews/preview-mobile-ecommerce-filters.html`](previews/preview-mobile-ecommerce-filters.html) e implementado em [`FilterBar.tsx`](app/src/components/FilterBar.tsx), [`MobileFilterSheet.tsx`](app/src/components/MobileFilterSheet.tsx), [`filterChannels.ts`](app/src/utils/filterChannels.ts) e [`types/content.ts`](app/src/types/content.ts):
+    - Barra dupla 50/50 (`Ordenar | Filtrar`) em outline com contador de filtros ativos, linha horizontal scrollável de chips ativos removíveis em outline, busca com `16px` no mobile, `enterKeyHint="search"` e botão `×` para limpar.
+    - Gaveta unificada `Filtros` com estado de rascunho, contagens ao vivo por categoria `(N)` e CTA dinâmico (`Ver X canais/podcasts/títulos`).
+    - Ordenação contextual com **Iniciantes primeiro** e **Episódios mais curtos** (exclusiva de `Podcasts`), mantendo o layout inline no desktop intacto.
+    - Corrigida condição de corrida no `popstate`/`history.back()` em [`sheet.tsx`](app/src/components/ui/sheet.tsx) para evitar fechamento automático ao alternar/reabrir bottom sheets.
+  - Ajustado [`AdminHeader.tsx`](app/src/components/admin/AdminHeader.tsx) com layout responsivo sem clipping, [`AdminContentList.tsx`](app/src/components/admin/AdminContentList.tsx) com `no-scrollbar` nas abas, botões **Editar** visíveis sem hover no mobile em [`SeriesMovieCard.tsx`](app/src/components/SeriesMovieCard.tsx) e [`AdminChannelCard.tsx`](app/src/components/admin/AdminChannelCard.tsx), e campos empilhados + `role="dialog"` + alvos de toque `>= 44px` no [`AdminEditDrawer.tsx`](app/src/components/admin/AdminEditDrawer.tsx).
+  - Alvos de toque do botão de favorito ampliados no mobile em [`ChannelCard.tsx`](app/src/components/ChannelCard.tsx) e [`SeriesMovieCard.tsx`](app/src/components/SeriesMovieCard.tsx).
 
-### 🟠 P1 — Curadoria & Povoamento de Conteúdo (Alimentação Contínua)
-- [ ] **Povoamento por Idioma:** Adicionar novos canais, séries, podcasts e sites sob demanda diretamente pelo Admin local (`localhost:5173/admin`). Catálogo atual conta com 122 itens ativos sincronizados.
+### 🟠 P1 — Curadoria & Povoamento de Conteúdo + Ponte Contextual
+- [ ] **Povoamento por Idioma:** Adicionar novos canais, séries, podcasts, pronúncia (15 guias mapeados em Espanhol) e sites sob demanda diretamente pelo Admin local (`localhost:5173/admin` — ou porta livre exibida pelo Vite). Catálogo atual conta com **730 itens sincronizados** (com Espanhol povoado em `YouTube: 34`, `Professores: 8`, `Podcasts: 14`, `Séries: 58`, `Sites: 1`).
+- [ ] **Ponte Contextual com o Leitor (`?import=...`):** Planejar e implementar ação contextual (*"Abrir no Leitor"*) em vídeos/sites compatíveis para enviar conteúdos diretamente ao `Language Reader`.
 
 ### 🟡 P2 — Deploy & Produção
 - [ ] **Deploy Cloudflare Pages:** Executar `npm run build` e publicar `app/dist` no Cloudflare Pages (`biblioteca-infinita.pages.dev`) após fechar o lote inicial de lançamento.

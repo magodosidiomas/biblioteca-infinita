@@ -911,28 +911,6 @@
         "subtitlesAvailable": true
       },
       {
-        "id": "extr_english_english",
-        "name": "extr@ English",
-        "url": "https://www.youtube.com/playlist?list=PLdYSWqTrWP2jyqWIdjsATbrb11uN_BMrF",
-        "tags": [
-          "Sitcom",
-          "Humor"
-        ],
-        "avatar": "https://i.ytimg.com/vi/a339HHJ247U/hqdefault.jpg",
-        "desc": "",
-        "subtitleTag": "Legendas [CC]",
-        "_langKey": "english",
-        "_format": "YouTube",
-        "reviewed": true,
-        "subtitlesAvailable": true,
-        "beginnerFriendly": true,
-        "transcriptUrl": null,
-        "avgDuration": null,
-        "platform": null,
-        "originalLanguage": null,
-        "originalLanguageLabel": null
-      },
-      {
         "id": "effortlessenglish",
         "name": "Effortless English",
         "url": "https://www.youtube.com/@AJHogeEffortlessEnglish",
@@ -1849,23 +1827,6 @@
         "originalLanguageLabel": "Alemão"
       },
       {
-        "id": "girls_from_ipanema_english",
-        "name": "Girls From Ipanema",
-        "url": "https://www.netflix.com/title/80216744",
-        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/189/472713.jpg",
-        "desc": "",
-        "tags": [
-          "Drama",
-          "Romance"
-        ],
-        "beginnerFriendly": false,
-        "subtitlesAvailable": true,
-        "subtitleTag": "Legendas [CC]",
-        "platform": "Netflix",
-        "originalLanguage": "portuguese",
-        "originalLanguageLabel": "Português"
-      },
-      {
         "id": "how_to_sell_drugs_online_fast_english",
         "name": "How to Sell Drugs Online (Fast)",
         "url": "https://www.netflix.com/title/80218448",
@@ -2066,6 +2027,23 @@
         "platform": "Netflix",
         "originalLanguage": "german",
         "originalLanguageLabel": "Alemão"
+      },
+      {
+        "id": "extra_english",
+        "name": "extr@ English",
+        "url": "https://www.youtube.com/playlist?list=PLdYSWqTrWP2jyqWIdjsATbrb11uN_BMrF",
+        "avatar": "https://i.ytimg.com/vi/a339HHJ247U/hqdefault.jpg",
+        "desc": "",
+        "tags": [
+          "Sitcom",
+          "Humor"
+        ],
+        "beginnerFriendly": true,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "YouTube",
+        "originalLanguage": "english",
+        "originalLanguageLabel": "Inglês"
       }
     ],
     "Professores": [],
@@ -3588,7 +3566,7 @@
         "desc": "Bienvenue!\n\nIci on explore des histoires sombres et des destins extraordinaires \n\n\n📱Pour toutes demandes commerciales ou pour participer à nos émissions en tant qu’ invité(e) ⬇️\nDelfalcaomedia@outlook.com\n\n\nRejoignez nous sur toutes les plateformes:\n\nInsta: Delfalcao Media\nTikTok: Delfalcao Media \nSnapchat: Delfalcao Media \nSpotify: Delfalcao media",
         "tags": [
           "Entrevistas",
-          "Conversação"
+          "Diálogos"
         ],
         "beginnerFriendly": false,
         "subtitlesAvailable": false,
@@ -4521,9 +4499,1019 @@
     "Recursos": []
   },
   "spanish": {
-    "YouTube": [],
-    "Podcasts": [],
+    "YouTube": [
+      {
+        "id": "spanish_0_dreaming_spanish",
+        "name": "Dreaming Spanish",
+        "url": "https://www.youtube.com/channel/UCouyFdE9-Lrjo3M_2idKq1A",
+        "avatar": "https://yt3.googleusercontent.com/7lhgWliLbYOvUOKhk7FVmSxUHaEcdeonmBhXnkMPbfI8M7w3nCG-8yaMC7WEEybLxfdO83zJow=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "⬇️ Get our award-winning app today! 🏆📱 At Dreaming Spanish, learn Spanish the way you learned your native language, namely, through immersion. To follow our method, simply start watching content at a level that is understandable to you, and gradually work your way up towards more and more advanced videos. As researchers like Dr. Stephen Krashen have shown over the past 40+ years, receiving comprehensible input, that is, messages that you can understand in the target language, is what actually results in language acquisition. For more details about our method, visit https://drming.es/method, or check out our mini-course “How to Learn a Language” in our playlists.",
+        "tags": [
+          "Iniciante",
+          "Materiais Adaptados",
+          "Cultura"
+        ],
+        "beginnerFriendly": true,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Múltiplos"
+      },
+      {
+        "id": "spanish_1_ted_en_espa_ol",
+        "name": "Sé Curioso — TED-Ed",
+        "url": "https://www.youtube.com/channel/UCshVTOdmZLdLj8LTV1j_0uw",
+        "avatar": "https://yt3.googleusercontent.com/vdB0b-Jk-EZqJSDyLTaOIPOEbdM_xBDvTlhtvAdH4SkM5VXqDVnOLVialM_4Nked437AeVCt_A=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Suscríbase para aprender algo nuevo cada semana. La misión de TED-Ed es crear lecciones que merezca el valor para compartir. Alimente y amplíe su curiosidad con nuestros premiados cortos de animación — publicado en Youtube y disponible con material didáctico complementario en ed.ted.com ¿Quieres sugerir un idea para una animació TED-Ed o participar en TED-Ed? Visita nuestro sitio web http://ed.ted.com/get_involved Considere apyoyarnos en Patreon. Al harcelo, apoyas diractamente a nuestra misión sin ánimo de lucro para crear contenido educativo gratis y de alta calidad: https://www.patreon.com/teded Para obtener más información sobre el uso de contenidos de TED-Ed con fines comerciales, por favor envíe una solictud de medios de comunicación a través de este enlace: https://media-requests.ted.com/",
+        "tags": [
+          "Educação",
+          "Ciência",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Latino-americano"
+      },
+      {
+        "id": "spanish_2_forbes_m_xico",
+        "name": "Forbes México",
+        "url": "https://www.youtube.com/user/forbesmexico",
+        "avatar": "https://yt3.googleusercontent.com/hk9QpqM-9srz_IQaBo5o7TqpuFQzjdqA98wN6U9xwAFMv0jcFPZcFi6rGNfTRO_ahZOI8T27Ww=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "La fuente global de negocios, finanzas y estilo de vida con mayor credibilidad en el mundo, ahora en México.",
+        "tags": [
+          "Notícias",
+          "Negócios",
+          "Finanças"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_3_kardmatch",
+        "name": "KARDMATCH",
+        "url": "https://www.youtube.com/user/Kardmatch",
+        "avatar": "https://yt3.googleusercontent.com/gjBj164tkkP47N66eo0jb_3PoffaXm2TFZ4_Kgt7pj8oyaaQ2glxWb6oDMr92_szNCOUeLZ682c=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Encuentra los mejores productos financieros en México en este enlace. 👇",
+        "tags": [
+          "Finanças",
+          "Economia"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_4_benshorts",
+        "name": "Benshorts",
+        "url": "https://www.youtube.com/channel/UCls0I-w3ynnObiKL8QgBa6g",
+        "avatar": "https://yt3.googleusercontent.com/BuTefuWzGVT1Qv1p0N-Lj3YuoJ4wgyPy-wHcmQveKOBZqruszVL2sGBWb6MwI_sC4nbr-NC-gg=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "HOLA, soy una criatura a base de carbono en el proceso de oxidación y hago videos, acompáñame. Contacto: hola@benshorts.com",
+        "tags": [
+          "Humor",
+          "Vlog"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_5_watchmojo_espa_ol_",
+        "name": "WatchMojo Español",
+        "url": "https://www.youtube.com/user/watchmojoespanol",
+        "avatar": "https://yt3.googleusercontent.com/ofuY4r2HdsKxxzw8cpWS_C1TCHjIP0jf0Zu2K4162-MK_3XYb8NvMuiHmGJygxbfkSaWaDhDsTc=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Te traemos listas de todo tipo de temas incluyendo Celebridades, Televisión, Cine, Anime y Videojuegos. Con videos publicados todos los días, siempre tendrás algo nuevo para ver. Visita nuestro catálogo de videos ORIGINALES cubriendo todo tipo de temas, pensados y creados específicamente para nuestra audiencia. ¡Cultura Pop, Celebridades, Películas, Gaming, Política, Los Últimos Titulares, Cómics y Superhéroes, dale click a la campanita y no te pierdas cada nuevo video de WatchMojo Español! Nuestras redes sociales; Instagram: http://www.instagram.com/watchmojoes Facebook: https://www.facebook.com/WatchMojoEspanol/ TikTok: https://www.tiktok.com/@watchmojoespanol",
+        "tags": [
+          "Cinema",
+          "Cultura",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Latino-americano"
+      },
+      {
+        "id": "spanish_7_visualpolitik",
+        "name": "VisualPolitik",
+        "url": "https://www.youtube.com/channel/UCJQQVLyM6wtPleV4wFBK06g",
+        "avatar": "https://yt3.googleusercontent.com/_zZ528oc8q2tnbZK_TVahY9w6faJYlk1_2u7GVptJmERHDTPIUCU59hNnmmn0nk5hFpDk243=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "In this channel we talk about politics and international events from all over the world!",
+        "tags": [
+          "Geopolítica",
+          "História",
+          "Notícias"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_9_sergio_ag_ero_oficial",
+        "name": "Sergio Agüero Oficial",
+        "url": "https://www.youtube.com/channel/UCMl6IV2MR5W2gg4qHYAqcoQ",
+        "avatar": "https://yt3.googleusercontent.com/osihVqFlv5iOfPysRLp-459p8NNPYeL_l19YFBrKs7ORrk527QpknLS0fBa5sty6lPf-rWWz=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Hola Gente de YouTube! Soy Sergio el \"Kun\" Aguero y este es mi canal oficial! Suscríbanse para enterarse de todas las novedades! Un abrazo!",
+        "tags": [
+          "Esportes",
+          "Vlog"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Argentina"
+      },
+      {
+        "id": "spanish_10_natgeo_latinoam_rica",
+        "name": "National Geographic Latinoamérica",
+        "url": "https://www.youtube.com/c/NatGeoLA",
+        "avatar": "https://yt3.googleusercontent.com/GC-FpT0nbV0nuF_QXKzaNHTV545TR1gQfULZaZOYgf58D8AfDxWanLlaQU366UKq44DadPMC=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Canal oficial de National Geographic Channel para Latinoamérica. Inspirando a la gente al cuidado de nuestro planeta. Desde 1888, hemos viajado por la Tierra, compartiendo sus historias increíbles con cada nueva generación. La misión de National Geographic es crear programas de apoyo a expediciones y en el trabajo de campo científico, fomentar la educación sobre la geografía de los estudiantes, promover la conservación natural y cultural, e inspirar al público a través de nuevos medios de comunicación, exposiciones vibrantes y eventos en directo. Más info: http://natgeola.com",
+        "tags": [
+          "Documentários",
+          "Ciência",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Latino-americano"
+      },
+      {
+        "id": "spanish_13_alanxelmundo",
+        "name": "alanxelmundo",
+        "url": "https://www.youtube.com/user/alanxelmundo",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_lfBnMUoeSBz1_MD_QApZSgEV1EeYEtelNOkfzoipVgtzU=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Quiero conocer el mundo y lo comparto en video. Yo te muestro lo que ninguna revista o programa te dirán. La verdad sobre los viajes. Videos nuevos Miércoles 5pm, Viernes 9pm y Domingos 10am (hora de México).",
+        "tags": [
+          "Viagem",
+          "Vlog",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_14_libros_para_cambiar_de_vida",
+        "name": "Libros para Cambiar de Vida",
+        "url": "https://www.youtube.com/channel/UC5lGwQtquctjaUZwcsor3bw",
+        "avatar": "https://yt3.googleusercontent.com/ttzYdfWj4H6Jmi061r0B0t86NNX1i9K5wXiak9_ibLQ9bhAlgwwSnlAFReCyMqKGoPRMn467ig=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "recomendadora de libros de guardia. colaboraciones: social@librosparacambiardevida.com enlaces: 📷 instagram: https://www.instagram.com/libroscdv/ 💃 tiktok: https://www.tiktok.com/@libroscdv 📙 goodreads: https://www.goodreads.com/librosCDV 📘 readwise: https://readwise.io/libroscdv/ 📑 mis resúmenes: https://payhip.com/LibrosParaCambiardeVida",
+        "tags": [
+          "Produtividade",
+          "Educação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_15_bogotaeats",
+        "name": "B.eats___",
+        "url": "https://www.youtube.com/channel/UCtVEfhGxf1OSO9yjtwkGx3A",
+        "avatar": "https://yt3.googleusercontent.com/Ak-Jz_ZEl0vdBqunAx6sjIkErMq1AermNI1zW2wskDIa-Rx7x7WKvj1n8wI4VYro33z8reIqaUE=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Somos un parche que se la juega por la comida, que conecta a la gente con experiencias gastronómicas memorables. Existimos para conectar al mundo, comiendo.",
+        "tags": [
+          "Gastronomia",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Colômbia"
+      },
+      {
+        "id": "spanish_16_aprendemosjuntos",
+        "name": "AprendemosJuntos",
+        "url": "https://www.youtube.com/channel/UCI6QcXatdaEAaRTRjl3dc0w",
+        "avatar": "https://yt3.googleusercontent.com/P3VvY1o8Gv3-maXnVrfmLvtk3C6MPr_KHG85a2Wi-NiOYfQTP3BksrMxrKjTFl-NbIKW-rVn=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "En BBVA creemos posible una vida mejor en un mundo más sostenible y queremos ofrecerte las herramientas para enfrentar los grandes retos del futuro. En este canal descubrirás las historias más inspiradoras y los contenidos más útiles para afrontar tu día a día, animándonos a luchar por una sociedad más inclusiva y respetuosa con el planeta. Suscríbete y no te pierdas todas nuestras novedades, ¡te esperamos!",
+        "tags": [
+          "Educação",
+          "Entrevistas",
+          "Filosofia"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_20_dw_documental",
+        "name": "DW Documental",
+        "url": "https://www.youtube.com/channel/UCQ1GpKa15ulyoQuxz7H4rng",
+        "avatar": "https://yt3.googleusercontent.com/6OSKHWpd76qqh1U3LtjqALFgUtlic_o4K6j53bVnFzAEWvOpNlr-JpOUDXHid5SVrjoVwOEElQ=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "DW Documental le brinda información más allá de los titulares. Maravíllese con los mejores documentales de canales alemanes y empresas productoras internacionales. Conozca personas enigmáticas, viaje a territorios lejanos y entienda las complejidades de la vida moderna, siempre cerca de eventos globales y asuntos de actualidad. Suscríbase a DW Documental y descubra cada día el mundo que le rodea. DW Netiqueta: http://p.dw.com/p/14KkY DW Documental es un producto de DW, el canal internacional de Alemania Deutsche Welle - Anstalt des öffentlichen Rechts Voltastr. 6 13355 Berlin",
+        "tags": [
+          "Documentários",
+          "Geopolítica",
+          "História"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Latino-americano"
+      },
+      {
+        "id": "spanish_21_hotmart_espa_ol",
+        "name": "Hotmart - Español",
+        "url": "https://www.youtube.com/channel/UCmxwwL8-OORMPFY31H3JrDQ",
+        "avatar": "https://yt3.googleusercontent.com/aWCfS-GfrmZQBIxRmkOmX8yi6FZsFfBYDvGiy896lCl0npdpsKjXPLFmWB_emeEzPzf0_vw0=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Nuestra plataforma es completa, gratuita para comenzar e ideal para tu futuro. Hotmart es una de las mayores empresas del mundo en ventas de productos digitales y una de las 50 mayores* plataformas del mundo que combinan educación con tecnología. Ya sea para aprender, enseñar o emprender online, en Hotmart encontrarás las herramientas adecuadas que te ayudarán en tu camino hacia el cambio que estás buscando. *GSV Global EdTech 50 - https://blog.hotmart.com/es/global-edtech/ https://www.hotmart.com/la",
+        "tags": [
+          "Marketing",
+          "Empreendedorismo",
+          "Produtividade"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Latino-americano"
+      },
+      {
+        "id": "spanish_22_dw_espa_ol",
+        "name": "DW Español",
+        "url": "https://www.youtube.com/c/dwespanol",
+        "avatar": "https://yt3.googleusercontent.com/TOHGshxAMW2Meq-N9EWB3T71en-ziaWoiFYWcjrhxQpOW4Wog3HwrAjDZIeCvj1q9VLPt_YsCA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "DW - La cadena internacional de Alemania. Noticias y análisis en español desde la perspectiva europea. Más de 170 periodistas de 16 países te informan de toda la actualidad internacional, de América y de Alemania. Con sus garantías de independencia periodística, DW ofrece una visión de los acontecimientos y desarrollos que ocurren en todo el mundo, aportando la visión alemana y otros puntos de vista. Así impulsa el intercambio de información y el entendimiento entre las culturas y los pueblos. Al mismo tiempo ofrece una puerta de acceso al idioma alemán. DW ofrece una imagen de Alemania como una nación culturalmente gestada dentro de Europa bajo la forma de un Estado democrático de derecho. Una invitación al diálogo: ten por favor en cuenta nuestra Netiquette a la hora de hacer tus contiribuciones. Condiciones de uso: https://p.dw.com/p/MF1G",
+        "tags": [
+          "Notícias",
+          "Geopolítica"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Latino-americano"
+      },
+      {
+        "id": "spanish_23_vice_en_espa_ol",
+        "name": "VICE en Español",
+        "url": "https://www.youtube.com/channel/UCYB6UxeSTHJyEMq-clobnrg",
+        "avatar": "https://yt3.googleusercontent.com/cvIuQGOd5wDUVQqaZSzDRXDbnY_EMfzVC3eAIfet1XhsPAOZ861WJKzklJ8Q2IFqIAyr7nQDT-U=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "La guía definitiva con la información más útil. Recopilamos historias fascinantes, mordaces, nunca vistas y a veces algo extravagantes de todos los rincones del planeta. Historias que han cambiado la forma de ver la cultura, la delincuencia, el arte, la fiesta, la moda, las protestas, internet y otros temas que ni siquiera tienen nombre aún. Echa un vistazo a nuestro creciente catálogo y descubre rincones del mundo que jamás imaginabas que podrían existir. Bienvenido a VICE. Demandes de parrainage pour cette chaîne et nos autres chaînes : advertising@linguana.com",
+        "tags": [
+          "Documentários",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_25_curiosamente",
+        "name": "CuriosaMente",
+        "url": "https://www.youtube.com/channel/UCX16cLWl6dCjlZMgUBxgGkA",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Un proyecto de comunicación pública del conocimiento producido por Estudio Haini. ¡Por el placer de aprender! A despertar el sentido de la maravilla que sólo el conocimiento puede dar. ¡Nuevos videos cada domingo a las 8:00 de la mañana! Nadie lo sabe todo y todos sabemos algo.",
+        "tags": [
+          "Ciência",
+          "Curiosidades",
+          "Educação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_26_lethalcrysis",
+        "name": "Lethal Crysis",
+        "url": "https://www.youtube.com/channel/UCJCen5xxTtU7cnVHe3n424A",
+        "avatar": "https://yt3.googleusercontent.com/t9E3uLOzSEJpI7LDd_Rs3Z6p6PL-tFJ2FPYjpSN8KjUqGexQ7UmUKAE6y49W0y9KeMd778On1_c=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Share your videos with friends, family, and the world",
+        "tags": [
+          "Documentários",
+          "Viagem"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_27_te_lo_resumo",
+        "name": "Te lo resumo",
+        "url": "https://www.youtube.com/channel/UCw7Bz6EHxlnOoBUBlJZCWCw",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nW9vIKLA2LLcNEswY6_TUIn1bvF16_DQYfAXSaSa7qrxjS=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Te lo resumo así nomás, un canal con resúmenes de tus series y películas favoritas o no tan favoritas o que ni siquiera sabías que existían. Desde The Walking Dead hasta Mi Familia Es un Dibujo, pasando por Stranger Things, Game Of Thrones, Lost, Verano del 98 o Dragon Ball Z. Pero también hay películas... como la Saga de Star Wars, o la saga de Terminator o la saga de El Señor De Los Anillos. Pero también está la saga de Mariano Martínez con Peligrosa Obsesión, Son Amores y Los Únicos. En fin... un montón de cosas.",
+        "tags": [
+          "Cinema",
+          "Humor"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Argentina"
+      },
+      {
+        "id": "spanish_29_coreano_vlogs",
+        "name": "Coreano Vlogs",
+        "url": "https://www.youtube.com/channel/UCsR7mvxkZ2GeENRqR6z7P_g",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_n80kOWZLU9ovto1Zalf82ORLRmtIB_8H-bZbCiwOkuJ_E=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "*Un poquito sobre mí* Me llamo Cristian Kim Empecé a hacer vídeos de YouTube para practicar mi español. Ahora vivo en México emprendiendo y disfrutando de su rica gastronomía. En mi canal comparto mi día a día. Espero que disfruten!",
+        "tags": [
+          "Vlog",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_30_noticias_caracol",
+        "name": "Noticias Caracol",
+        "url": "https://www.youtube.com/user/noticiascaracol",
+        "avatar": "https://yt3.googleusercontent.com/dHWWoN9qQQz6IXAAU7VdROXXhql4QA_1Nc1W4pYzHcbnrSy4YOtrXwyrqbIEdyWv_gnddgWY=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Share your videos with friends, family, and the world",
+        "tags": [
+          "Notícias"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Colômbia"
+      },
+      {
+        "id": "spanish_31_luisito_comunica",
+        "name": "Luisito Comunica",
+        "url": "https://www.youtube.com/user/LuisitoComunicaa",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nyXrAAt-FJ5azOAUoNd5Iw0aGQb-_b-SLSOkW0B_N2md4=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "El canal más chido de YouTube luisitocomunica@wearedw.com",
+        "tags": [
+          "Vlog",
+          "Viagem",
+          "Humor"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_32_consigue_tu_trabajo",
+        "name": "Consigue Tu Trabajo",
+        "url": "https://www.youtube.com/channel/UCo4y77YI2ZurvvABWIq9oOQ",
+        "avatar": "https://yt3.googleusercontent.com/AOd6T79E1PbBnzzmx8gEat8IWZ61RnGW735Jq5OZ3ONWUMAoJ0-rVH3KtQkJdtLQEJiE7viV=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "¡Hola! Soy Ariel Diaz, especialista en el mercado laboral. En nuestro canal te ofrecemos consejos prácticos de manera gratuita sobre temas de búsqueda de empleo y crecimiento profesional. 💥 [SEMINARIO GRATIS con PLANTILLA DE CV] ▶https://recursos.consiguetutrabajo.com/ ¿Solicitas trabajo y no te llaman? Mira mi seminario gratis donde te enseño cómo lograr que los reclutadores te llamen. 👇👇 Recursos Adicionales 👇👇 ✅ Curso Entrevista Exitosa: https://programas.consiguetutrabajo.com/entrevista_exitosa_ctt ✅ Curso Consigue Tu Trabajo con LinkedIn: https://programas.consiguetutrabajo.com/linkedin-oferta ✅ Test de Personalidad: https://www.16personalities.com/es Me puedes encontrar aquí 📍 ✓http://www.instagram.com/arieldiazoficial ✓http://www.facebook.com/arieldiazoficial ✓http://www.linkedin.com/in/arieldiazoficial ✓http://www.tiktok.com/@arieldiazoficial ¡Este es el tiempo donde vamos a lograr, que el trabajo de tus sueños se haga realidad!",
+        "tags": [
+          "Carreira",
+          "Produtividade"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Latino-americano"
+      },
+      {
+        "id": "spanish_34_fuera_de_foco",
+        "name": "Fuera de Foco",
+        "url": "https://www.youtube.com/c/FueraDeFocoFRP",
+        "avatar": "https://yt3.googleusercontent.com/Li4nm8mVIUhMCLzf9k6rNOtWvqUX7OAi9c37hc0OtK3jqPfeCN8CTrqcsuPU_at5_0r-fc4U1w=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Análisis y opinión sobre cine y televisión. Desde lo que está en cartelera hasta los movimientos raros de los estudios. Hollywood, México y todo lo que merezca atención.",
+        "tags": [
+          "Cinema",
+          "Comentários"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_35_date_un_vlog",
+        "name": "Date un Vlog",
+        "url": "https://www.youtube.com/channel/UCQX_MZRCaluNKxkywkLEgfA",
+        "avatar": "https://yt3.googleusercontent.com/SSwjoANvuIj6vwUl8KDoeZ13WJTkqPbg2dmaVjurBwbcsWWyaBeupnNWaZk6owVkLnJ31gU1Cw=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Hago la siensia",
+        "tags": [
+          "Ciência",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_38_c_de_ciencia",
+        "name": "CdeCiencia",
+        "url": "https://www.youtube.com/user/CdeCiencia",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_l9rmItabl-zw-33MhJFtsZmmVcHKkVBf3cyEI304cTYO8=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Hola, ¡bienvenido a CdeCiencia! ¿Te apasiona la ciencia? ¡Este es tu canal! Mi nombre es Martí, y en CdeCiencia encontrarás vídeos tratando los temas más fascinantes de nuestro universo y existencia, desde una perspectiva científica pero también filosófica. Contacto marcas/colaboraciones: cdeciencia@flake-agency.com Contacto personal: marticdeciencia@gmail.com",
+        "tags": [
+          "Ciência",
+          "Filosofia"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_39_magic_markers",
+        "name": "Magic Markers",
+        "url": "https://www.youtube.com/channel/UCjxeK_mixc2-AvWUSmqe1gg",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_l_AOnGKg_XVSjKmsiPBa2w65y4Wa87OGGzPNf8dYkUEfs=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Hacemos explicaciones. La mayoría de los videos que hacemos son por encargo, pero también tratamos de sacar tiempo para hablar sobre los temas que nos interesan a nosotros.",
+        "tags": [
+          "Educação",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Colômbia"
+      },
+      {
+        "id": "spanish_42_juan_sebastian_celis_maya",
+        "name": "Éxito Financiero — Finanzas Personales Y Educación",
+        "url": "https://www.youtube.com/user/DesarrolloPersonalTV",
+        "avatar": "https://yt3.googleusercontent.com/sM-8TmcTKDF_JCIqR6PyZrV5mClXR1CEkegBkeHTAyxKhyfDHuz7PB1DXFXQGvxljv3YVWAU=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Finanzas personales por Sebas Celis. Aprende a tomar mejores decisiones con tu dinero y a construir tranquilidad, seguridad y éxito financiero.",
+        "tags": [
+          "Finanças",
+          "Produtividade"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Colômbia"
+      },
+      {
+        "id": "spanish_43_espa_ol_autom_tico",
+        "name": "Español Automático | Speak Spanish Naturally",
+        "url": "https://www.youtube.com/channel/UCj2Gb3Zq814Fruw7Kpc5QIQ",
+        "avatar": "https://yt3.googleusercontent.com/mXOh9e6yJIowHYMT7JedF5siM4hah2BGuOADKdcwjwVhrAmTBQhtMV9F17cDXfKzMa1m0CW40Yg=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Could you speak Spanish for 3 minutes without translating? Most Spanish learners get stuck because they translate in their head. On this channel you’ll learn how to unlock your ear and your tongue so Spanish starts coming out naturally. 🎁 Download the Free Anti-Frustration Guide: https://www.espanolautomatico.com/freebie-guia-anti-frustracion",
+        "tags": [
+          "Iniciante",
+          "Materiais Adaptados",
+          "Cultura"
+        ],
+        "beginnerFriendly": true,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_44_tyc_sports",
+        "name": "TyC Sports",
+        "url": "https://www.youtube.com/channel/UC72ZaBKI-Bo5fjmWEYonhJw",
+        "avatar": "https://yt3.googleusercontent.com/VkAgCIDmeBeTHRQhvzF4Pfqu-JbLy2WWvcwBB_qVwhKp-I30toccvyxlGJlbFpcJscwCQ1HwAg=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Un canal. Todo el deporte.",
+        "tags": [
+          "Esportes",
+          "Notícias"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Argentina"
+      },
+      {
+        "id": "spanish_46_easy_spanish",
+        "name": "Easy Spanish",
+        "url": "https://www.youtube.com/channel/UCAL4AMMMXKxHDu3FqZV6CbQ",
+        "avatar": "https://yt3.googleusercontent.com/67uro9RPZZ0_gMdRHQ7cK_OM2MOwiGSIOR6_UZ3cHMZUhrTqfjpNIb90g_rj3DjD9e3SIQWNWw=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Learn Spanish with our 🎥 videos, 🎙️ podcasts, 📝 exercises, 🗣️ conversation calls and more! 🎥 We’re making videos for beginner, intermediate and advanced Spanish learners, from the streets of Barcelona and Mexico City. If you're just starting out on your Spanish-learning journey, take a look at our A1 playlist for absolute beginners. 🎙️In our podcast, you can listen to real conversations with Pau and the Easy Spanish team, at a relaxed pace. You can find all the episodes at https://www.easyspanish.fm or in your favourite podcast app. 📝🗣️ What about exercises and conversation calls? If you're looking for more learning materials and opportunities, or just want to support our project, then we'd love you to become a member of our community 💛. You can find all the info about membership perks on our website: https://www.easy-spanish.org/membership",
+        "tags": [
+          "Iniciante",
+          "Materiais Adaptados",
+          "Entrevistas",
+          "Cultura"
+        ],
+        "beginnerFriendly": true,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas bilíngues",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Múltiplos"
+      },
+      {
+        "id": "spanish_48_cyberclick_marketing_digital",
+        "name": "Cyberclick • Marketing Digital",
+        "url": "https://www.youtube.com/user/cyberclicknet",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_lNJ4rSC5gdXxFag-eSu2GTjlh7sn91p86C4VxPWJ0x6yY=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Cyberclick es una empresa tecnológica especializada en marketing digital y ventas, con más de 25 años de experiencia en el desarrollo y optimización de estrategias orientadas a resultados. Trabajamos en equipos multidisciplinares y altamente especializados en campos como Paid Media, Inbound Marketing, Video Marketing, Social Media, Influencer Marketing, Data Science y Data Analytics, Ecommerce, Marketplaces, Integraciones de datos y Formaciones a medida. En nuestro canal encontrarás las últimas tendencias, así como estrategias, tutoriales y consejos para sacar el máximo partido a los diferentes canales digitales. ¡Suscríbete para no perderte ninguno de nuestros vídeos!",
+        "tags": [
+          "Marketing",
+          "Negócios"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_57_un_mundo_inmenso",
+        "name": "Un Mundo Inmenso",
+        "url": "https://www.youtube.com/channel/UCdwdFOhBP9CoAOlHDTmTxaw",
+        "avatar": "https://yt3.googleusercontent.com/1rZi_zROHowLM3cFtPDDce2GSkSP_PxznuZ_HJQrnYkCn4VpPsXrBEnJP5NdALni82QSznqokQ=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "In today's world we live connected to what happens in corners far from our reality. Many times we feel the impact of some events that happen thousand of kilometers away and it seems they are part of our daily life. However, in the middle of the 21st century, the planet Earth remains vast for each of us. We are interested in knowing how the current world works and transmit it through small stories. In the middle of so many news that arise every day, we want to look beyond and find the most incredible singularities that live with us. ✉️ hola@unmundoinmenso.com",
+        "tags": [
+          "Geografia",
+          "Curiosidades",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "_langKey": "spanish",
+        "_format": "YouTube",
+        "accent": "Argentina"
+      }
+    ],
+    "Podcasts": [
+      {
+        "id": "spanish_6_espa_olistos",
+        "name": "Españolistos",
+        "url": "https://www.espanolistos.com/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/9c/c9/3e/9cc93e7a-221b-cf7d-13aa-6b40db4f30ca/mza_11810121341173213205.jpg/600x600bb.jpg",
+        "desc": "¿Alguna vez has querido expresar una idea profunda en español, pero de repente te quedas sin palabras? Tal vez conoces mucha gramática, entiendes los podcasts y puedes mantener conversaciones básicas, pero cuando quieres hablar de tus experiencias, opiniones o emociones, sientes que tu español no fl",
+        "tags": [
+          "Diálogos",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": "https://www.espanolistos.com/",
+        "avgDuration": "29",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Colômbia"
+      },
+      {
+        "id": "spanish_17_notes_in_spanish_conversations",
+        "name": "Notes in Spanish - Conversations",
+        "url": "https://www.notesinspanish.com/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/f9/55/35/f9553507-0448-68ef-e55d-498ebba35e76/mza_3758446935673412446.jpg/600x600bb.jpg",
+        "desc": "Ben and Marina bring you real Spanish conversations on real-world topics, designed to help take your Spanish up to the next level. This is the genuine Spanish you will never find in a text book or classroom. See notesinspanish.com for more info and accompanying worksheets.",
+        "tags": [
+          "Iniciante",
+          "Diálogos",
+          "Cultura"
+        ],
+        "beginnerFriendly": true,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": "26",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_36_notes_in_spanish_advanced",
+        "name": "Notes in Spanish Advanced",
+        "url": "https://www.notesinspanish.com/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/4e/61/35/4e6135d3-a2c8-b2fb-d3c9-9ec50896adde/mza_12500619846946977973.jpg/600x600bb.jpg",
+        "desc": "Ben and Marina bring you podcasts in high level Spanish covering culture, news, conversation, and all the cool words they never teach you in class... Now with transcript pages and worksheets! Visit notesinspanish.com for details. See our Notes in Spanish Intermediate podcast too!",
+        "tags": [
+          "Avançado",
+          "Diálogos",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": "https://www.notesinspanish.com/",
+        "avgDuration": "12",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_18_podcast_from_spain",
+        "name": "Podcast from Spain",
+        "url": "https://podcastfromspain.com/category/spanish-podcasts-free/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts/v4/34/e8/5b/34e85be3-06c1-6e44-c0bd-3aa62c78f34d/mza_3116561406390492620.jpg/600x600bb.jpg",
+        "desc": "Learn listening to Spanish Podcast Aprende escuchando podcast en español",
+        "tags": [
+          "Aprendizado de Idiomas",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": "https://podcastfromspain.com/category/spanish-podcasts-free/",
+        "avgDuration": null,
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_19_curiosidades_de_la_historia",
+        "name": "Curiosidades de la Historia",
+        "url": "https://historia.nationalgeographic.com.es/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/c5/18/f5/c518f528-58a5-0fa1-eac6-88ea5e493e83/mza_5726812221270559590.jpg/600x600bb.jpg",
+        "desc": "Roma, Egipto, Grecia... Conoce alguno de los momentos más interesantes de la historia de la mano de nuestros amenos podcasts en los que relatamos algunos curiosos episodios históricos. ¿Cómo era la educación en la Grecia Clásica? ¿Por qué hay momias de animales? ¿Desde cuándo nos vacunamos? ¿Fue Ner",
+        "tags": [
+          "História",
+          "Curiosidades"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": "13",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_63_se_habla_espa_ol_podcasts_quince_turismo_cultural",
+        "name": "Se Habla Español",
+        "url": "https://www.quincetc.es/podcast",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/ae/d4/0d/aed40d26-b4bc-5038-ec4c-28c4da6d02a5/mza_2566805497177075786.jpg/600x600bb.jpg",
+        "desc": "Bienvenido a Se Habla Español, un podcast para aprender español escuchando español real. En cada episodio escuchamos fragmentos de entrevistas de personas famosas actores, deportistas, periodistas o emprendedores y después analizamos lo que dicen para ayudarte a entender",
+        "tags": [
+          "Entrevistas",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": "https://www.quincetc.es/podcast",
+        "avgDuration": "31",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_28_unlimited_spanish_podcast",
+        "name": "Unlimited Spanish Podcast",
+        "url": "https://unlimitedspanish.com/podcasts/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0f/60/16/0f6016d2-d7a1-c866-acc5-6bfbf69af33d/mza_17493148723606665253.jpg/600x600bb.jpg",
+        "desc": "The Unlimited Spanish Podcast is your resource for practicing your Spanish speaking and listening. You will learn Spanish with the Question and Answer (TPRS) and Point of View techniques. You will also learn about the Spanish culture and the language itself. Finally, you will get valuable advice on",
+        "tags": [
+          "Aprendizado de Idiomas",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": "https://unlimitedspanish.com/podcasts/",
+        "avgDuration": "14",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_33_historias_perdidas",
+        "name": "Historias Perdidas",
+        "url": "https://open.spotify.com/show/2juHTbUW50AdvN1sERHDSG",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/b3/ca/65/b3ca6558-8b17-c529-23a0-b98077dddd36/mza_17108018676743838283.jpeg/600x600bb.jpg",
+        "desc": "Historias perdidas es una invitación a recorrer el mágico mundo de los grandes misterios de la humanidad. Escritas y contadas con maestría por el periodista mexicano León Krauze y producidas por la prestigiosa casa productora de documentales Clío, cada uno de los episodios te resultará un viaje inig",
+        "tags": [
+          "História",
+          "Mistério"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "México"
+      },
+      {
+        "id": "spanish_41_hoy_hablamos_podcast_diario_para_aprender_espa_ol",
+        "name": "Hoy Hablamos: Podcast diario para aprender español",
+        "url": "https://www.hoyhablamos.com/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/72/ee/37/72ee370b-3d51-27f2-92a2-37a3a3057391/mza_4998403547888481662.jpg/600x600bb.jpg",
+        "desc": "Publicamos un episodio cada día de lunes a viernes, sobre temas muy variados para aprender español. Tenemos más de 2000 episodios. Para acceder al catálogo completo, hazte suscriptor premium en hoyhablamos.com",
+        "tags": [
+          "Intermediário",
+          "Cultura",
+          "Aprendizado de Idiomas"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": "18",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_45_espa_ol_con_juan",
+        "name": "Español con Juan",
+        "url": "https://1001reasonstolearnspanish.com/podcasts/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/ba/68/68/ba6868c4-845b-3ce7-9ba2-0fb6af332142/mza_11934988997436554931.jpg/600x600bb.jpg",
+        "desc": "Un podcast en español para aprender español",
+        "tags": [
+          "Aprendizado de Idiomas",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": "24",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_47_radio_ambulante",
+        "name": "Radio Ambulante",
+        "url": "https://radioambulante.org/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/cd/6b/d8cd6bfc-e830-636b-120e-b41a033e6daf/mza_3995577235346338075.jpg/600x600bb.jpg",
+        "desc": "Radio Ambulante es un podcast pionero en español que cuenta crónicas latinoamericanas en audio, celebrando la diversidad y complejidad de la región. / Radio Ambulante is an award-winning Spanish language podcast that uses long-form audio journalism to tell neglected and under-reported Latin American",
+        "tags": [
+          "Documentários",
+          "Cultura",
+          "Notícias"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": "https://radioambulante.org/",
+        "avgDuration": "40",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Múltiplos"
+      },
+      {
+        "id": "spanish_61_charlas_hispanas_aprende_espa_ol_learn_spanish_podcast_podtail",
+        "name": "Charlas Hispanas",
+        "url": "https://charlashispanas.com/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/7c/ec/67/7cec6789-468b-dcf2-01f7-70f30e445954/mza_164336055060699244.jpg/600x600bb.jpg",
+        "desc": "Podcast para aprender español y cultura latinoamericana",
+        "tags": [
+          "Cultura",
+          "Aprendizado de Idiomas"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": "14",
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Múltiplos"
+      },
+      {
+        "id": "spanish_59_episodios_espa_ol_podcast_spanishpodcast_",
+        "name": "Spanishpodcast.org",
+        "url": "https://www.spanishpodcast.org/podcasts/",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/82/7e/21/827e21fa-660c-5467-2dc1-b659af6c2a7b/fdr.usbqzarf.jpg/600x600bb.jpg",
+        "desc": "Podcast grabado por hablantes nativos de Barcelona con episodios temáticos sobre expresiones idiomáticas y cultura española.",
+        "tags": [
+          "Cultura",
+          "Aprendizado de Idiomas"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": "https://www.spanishpodcast.org/podcasts/",
+        "avgDuration": null,
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_62_aprende_espa_ol_con_latin_ele_nivel_intermedio",
+        "name": "Aprende Español con Latin ELE - Nivel Intermedio",
+        "url": "https://www.latinele.com/nivel-intermedio",
+        "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1e/ad/e8/1eade844-447f-8d19-d200-7119dab2862a/mza_10592446727591158376.jpg/600x600bb.jpg",
+        "desc": "Want to learn español with a Latino touch? 🌎Welcome to Chatting in Latino Spanish, the podcast for intermediate Spanish learners who want to level up their listening skills and dive into Latin American culture!Through engaging conversations with native speakers from across the region, you’ll hear r",
+        "tags": [
+          "Intermediário",
+          "Cultura",
+          "Diálogos"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "transcriptUrl": null,
+        "avgDuration": null,
+        "_langKey": "spanish",
+        "_format": "Podcasts",
+        "accent": "Latino-americano"
+      }
+    ],
     "Séries": [
+      {
+        "id": "berlin_spanish",
+        "name": "Berlín",
+        "url": "https://www.netflix.com/title/81586657",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/497/1243972.jpg",
+        "desc": "",
+        "tags": [
+          "Ação",
+          "Policial"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Espanha"
+      },
+      {
+        "id": "cien_anos_de_soledad_spanish",
+        "name": "Cien años de soledad",
+        "url": "https://www.netflix.com/title/81087583",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592186.jpg",
+        "desc": "",
+        "tags": [
+          "Drama",
+          "Fantasia"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Colômbia"
+      },
+      {
+        "id": "club_de_cuervos_spanish",
+        "name": "Club de Cuervos",
+        "url": "https://www.netflix.com/title/80030346",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/184/460152.jpg",
+        "desc": "",
+        "tags": [
+          "Drama",
+          "Humor"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "México"
+      },
+      {
+        "id": "el_caso_asunta_spanish",
+        "name": "El caso Asunta",
+        "url": "https://www.netflix.com/title/81632783",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/515/1287628.jpg",
+        "desc": "",
+        "tags": [
+          "Drama",
+          "Policial"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Espanha"
+      },
+      {
+        "id": "el_eternauta_spanish",
+        "name": "El Eternauta",
+        "url": "https://www.netflix.com/title/80199689",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/554/1385448.jpg",
+        "desc": "",
+        "tags": [
+          "Drama",
+          "Ação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Argentina"
+      },
+      {
+        "id": "el_marginal_spanish",
+        "name": "El Marginal",
+        "url": "https://www.netflix.com/title/80115297",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/83/208195.jpg",
+        "desc": "",
+        "tags": [
+          "Drama",
+          "Ação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Argentina"
+      },
+      {
+        "id": "el_reino_spanish",
+        "name": "El Reino",
+        "url": "https://www.netflix.com/title/81125115",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/347/867764.jpg",
+        "desc": "",
+        "tags": [
+          "Drama",
+          "Policial"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Argentina"
+      },
+      {
+        "id": "entrevias_spanish",
+        "name": "Entrevías",
+        "url": "https://www.netflix.com/title/81557870",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/408/1022160.jpg",
+        "desc": "",
+        "tags": [
+          "Drama",
+          "Ação"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Espanha"
+      },
       {
         "id": "la_casa_de_papel_spanish",
         "name": "La Casa de Papel",
@@ -4539,7 +5527,8 @@
         "subtitleTag": "Legendas [CC]",
         "platform": "Netflix",
         "originalLanguage": "spanish",
-        "originalLanguageLabel": "Espanhol"
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Espanha"
       },
       {
         "id": "la_cocinera_de_castamar_spanish",
@@ -4556,7 +5545,26 @@
         "subtitleTag": "Legendas [CC]",
         "platform": "Netflix",
         "originalLanguage": "spanish",
-        "originalLanguageLabel": "Espanhol"
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Espanha"
+      },
+      {
+        "id": "paquita_salas_spanish",
+        "name": "Paquita Salas",
+        "url": "https://www.netflix.com/title/80195828",
+        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/80/202390.jpg",
+        "desc": "",
+        "tags": [
+          "Drama",
+          "Humor"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": true,
+        "subtitleTag": "Legendas [CC]",
+        "platform": "Netflix",
+        "originalLanguage": "spanish",
+        "originalLanguageLabel": "Espanhol",
+        "accent": "Espanha"
       },
       {
         "id": "3_spanish",
@@ -4828,23 +5836,6 @@
         "platform": "Netflix",
         "originalLanguage": "english",
         "originalLanguageLabel": "Inglês"
-      },
-      {
-        "id": "girls_from_ipanema_spanish",
-        "name": "Girls From Ipanema",
-        "url": "https://www.netflix.com/title/80216744",
-        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/189/472713.jpg",
-        "desc": "",
-        "tags": [
-          "Drama",
-          "Romance"
-        ],
-        "beginnerFriendly": false,
-        "subtitlesAvailable": true,
-        "subtitleTag": "Legendas [CC]",
-        "platform": "Netflix",
-        "originalLanguage": "portuguese",
-        "originalLanguageLabel": "Português"
       },
       {
         "id": "how_to_sell_drugs_online_fast_spanish",
@@ -5370,9 +6361,178 @@
         "originalLanguageLabel": "Alemão"
       }
     ],
-    "Professores": [],
+    "Professores": [
+      {
+        "id": "spanish_49_lirica_app_learn_languages_with_music",
+        "name": "Lirica - Language Learning with Music",
+        "url": "https://www.youtube.com/c/LearnSpanishThroughMusic",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nu78QvUyydHjMBRHiUl8XxOkQq6z-kb7JBzKDy6p7QH2A=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Share your videos with friends, family, and the world",
+        "tags": [
+          "Professor de Idiomas",
+          "Música"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Professores",
+        "isTeacher": true,
+        "accent": "Múltiplos"
+      },
+      {
+        "id": "spanish_8_espa_ol_con_juan",
+        "name": "Español con Juan",
+        "url": "https://www.youtube.com/channel/UCoHJ7PkM6T92LwgJgrnDhWA",
+        "avatar": "https://yt3.googleusercontent.com/Kt5p3IybD6Gw2SDzSRaRjWfC3mZ5oUmSoJdJPU9ByKvPxZKzz38jb22mQEjukbcqRmcpfPR8uA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Te ayudo a hablar español mejor y de manera más natural. ✅ En contexto, con historias divertidas y comentarios interesantes. ✅ Con repetición gradual de expresiones y estructuras clave. ✅ Sin pasar horas y horas analizando la gramática. ⚠️ No prometo milagros, pero este método funciona. Lo sé porque llevo más de 20 años dando clase de español para extranjeros con esta metodología (fui profesor en la Universidad de Londres), y más del 90% de mis estudiantes confirma que su español ha mejorado mucho con mis cursos. 🎯",
+        "tags": [
+          "Professor de Idiomas",
+          "Cultura",
+          "Diálogos"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Professores",
+        "isTeacher": true,
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_12_espa_ol_con_mar_a",
+        "name": "Español con María - Spanish with María",
+        "url": "https://www.youtube.com/channel/UCiCwYsOVt-EirMwYht345MQ",
+        "avatar": "https://yt3.googleusercontent.com/rD9xjnl3fSX5KZx17_00-SDAu4BVB2qF1Y9_7yGNIc-p_IK2pSK_SFJoUx-dKvu8BUWaMP5hcQ=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Español con María is the tropical way to learn Spanish online. Here you will find Spanish lessons in videos, you will Learn Spanish grammar, find Spanish listening excercises, videos that will help you improve yout vocabulary and so much more...Visit www.espanolconmaria.com and check out all the resources we have. We have Spanish lessons on different topics and with different formats, designed and recorded by Spanish teachers with María. All our teachers are natives of Colombia. Join our community and discover how fun it is to learn Spanish.",
+        "tags": [
+          "Professor de Idiomas",
+          "Gramática",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Professores",
+        "isTeacher": true,
+        "accent": "Colômbia"
+      },
+      {
+        "id": "spanish_50_tu_escuela_de_espa_ol",
+        "name": "Tu escuela de español",
+        "url": "https://www.youtube.com/c/TuescueladeespanolEs",
+        "avatar": "https://yt3.googleusercontent.com/68DCunXmhQdkkERW5Nux-o1c3VM8i6JhwIplDadqQHzP2I3NJH4zGplOnwnSy-FFBxagMLIzYQ=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "En este canal encontrarás vídeos para aprender español, con explicaciones sobre gramática, listas de vocabulario por temas, vídeos de fonética, expresiones coloquiales, etc. Además, te mostraré la vida cotidiana y las principales costumbres de España. Los vídeos están clasificados por niveles: básico, intermedio y avanzado. Todos están en español y, tienen subtítulos en este idioma y algunos de nivel básico también tienen subtítulos en inglés. Y, si quieres mejorar aún más tu español, en mi web (https://www.tuescueladeespanol.es) te ofrezco más fórmulas para aprender este idioma: clases online por videoconferencia y cursos online.",
+        "tags": [
+          "Professor de Idiomas",
+          "Gramática",
+          "Fonética"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Professores",
+        "isTeacher": true,
+        "accent": "Espanha"
+      },
+      {
+        "id": "spanish_51_storylearning_spanish",
+        "name": "StoryLearning Spanish",
+        "url": "https://www.youtube.com/channel/UCxsmrNI05NHuHCsNe8UhJ3w",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_m5uyrAkfT_3OuDRubBhxN-FhVsGOcRxgrMr6YkphybTFA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "We help language learners improve their Spanish skills through stories! 📖❤️ Our videos are presented by native Spanish speakers from Spain and Latin America (Mexico, Argentina, Venezuela), so you can listen to a wide variety of accents. Our fiction and non-fiction stories come with bilingual subtitles that will allow you to understand and improve your Spanish reading and writing skills while you enjoy the video. This channel is powered by StoryLearning.",
+        "tags": [
+          "Professor de Idiomas",
+          "Aprendizado de Idiomas"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Professores",
+        "isTeacher": true,
+        "accent": "Múltiplos"
+      },
+      {
+        "id": "spanish_52_why_not_spanish",
+        "name": "Bilingue Blogs",
+        "url": "https://www.youtube.com/@Bilingueblogs",
+        "avatar": "https://yt3.googleusercontent.com/qsliK8Ph3_endpIjq5usQfrcZQt2YC71v6VaRyrClCSlL8iWzRpcB4AK4vBLpr3cD3rAwLruzqA=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Bilingüe Blogs helps English speakers learn real world Spanish so you can speak with confidence and sound natural. Caribbean Spanish and everyday Latin American Spanish, Dominican Spanish and Puerto Rican Spanish, pronunciation and accent training, listening practice for fast native speakers, and simple grammar that actually clicks. You’ll learn through conversations, role play, stories, street interviews, travel vlogs, and accent breakdowns, plus practical vocab for real life like dating, travel, ordering food, meeting family, and work 🇩🇴🇵🇷 Beginner to advanced, I’ll help you stop translating in your head, build your flow, and speak Spanish like a native. If you want to go deeper, everything I offer lives in the link on my channel, pick what fits you.",
+        "tags": [
+          "Professor de Idiomas",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Professores",
+        "isTeacher": true,
+        "accent": "Latino-americano"
+      },
+      {
+        "id": "spanish_53_spanishland_school",
+        "name": "Spanishland School",
+        "url": "https://www.youtube.com/channel/UCrMqdq1osi5ECCBkia2jsNw",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kj9PXcAGXEikOQbGpsQuvn7oloIkuRSjTC-sCsH8fYLY8=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "Spanishland existe para ayudar a los estudiantes de nivel intermedio y avanzado a mejorar en todas las áreas y a alcanzar el siguiente nivel. Hacemos videos de gramática, vocabulario, expresiones, entrevistas a hispanohablantes, ejercicios de escucha y más. 💗Join our Membership for Intermediate & Advanced Students https://spanishlandschool.com/member/ Tendrás clases en vivo cada semana, más de 24 cursos de gramática clasificados por niveles, un podcast privado, ejercicios de escritura, clases de conversación en grupos al fin del mes, respuestas a tus preguntas y más. 👩‍🏫 Spanish Conversational Classes with our 2 colombian tutors: (1-on-1 & Groups of 3 students). Sign up here: https://spanishlandschool.com/classes/ 🎁Visit us at: https://spanishlandschool.com/ ✅ Españolistos PODCAST (30 minute conversations in Spanish): https://www.espanolistos.com ✅ Spanishland PODCAST (10 minute Tips about Grammar, Slang & Expressions): https://spanishlandschool.com/category/podcast/",
+        "tags": [
+          "Professor de Idiomas",
+          "Gramática",
+          "Entrevistas"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Professores",
+        "isTeacher": true,
+        "accent": "Colômbia"
+      },
+      {
+        "id": "spanish_55_spanish_with_vicente",
+        "name": "Spanish with Vicente",
+        "url": "https://www.youtube.com/c/SpanishwithVicente",
+        "avatar": "https://yt3.googleusercontent.com/RvFjYMb3Eh-9cA19h3hDWe1W4S4_zs-ZfbE0ZizwuzIiiiTh3PmDPG9He63YfR7dNXdGCiGjDFk=s900-c-k-c0x00ffffff-no-rj",
+        "desc": "¡Hola! 🤔 Are you learning Spanish? 🤔 Welcome to Spanish with Vicente. I am Spanish teacher and founder os the Academia de Español Online at: https://www.spanishwithvicente.com/ and also trainer and official examiner of the DELE exams od the Instituto Cervantes. In this channel you can learn spanish with videos (in Spanish with Spanish subtitles) about: Spanish idiomas, grammar, Vlogs to learn Spanish, vocabulary, DELE exams, Spanish culture, etc. With this channel my purpose is to make easier the process to learn Spanish. SUSCRIBE NOW!",
+        "tags": [
+          "Professor de Idiomas",
+          "Gramática",
+          "Cultura"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Professores",
+        "isTeacher": true,
+        "accent": "Espanha"
+      }
+    ],
     "Pronúncia": [],
-    "Recursos": []
+    "Recursos": [
+      {
+        "id": "spanish_11_a_mi_aire_lingq_",
+        "name": "A Mi Aire (LingQ)",
+        "url": "https://www.lingq.com/en/learn/es/web/course/280953",
+        "avatar": "https://static.lingq.com/static/webapp/images/public/home/v6/home-og-v2.jpg",
+        "desc": "Conversational Spanish podcast and reading course featuring natural conversations about everyday life and current events.",
+        "tags": [
+          "Aprendizado de Idiomas",
+          "Material de Apoio",
+          "Diálogos"
+        ],
+        "beginnerFriendly": false,
+        "subtitlesAvailable": false,
+        "subtitleTag": null,
+        "_langKey": "spanish",
+        "_format": "Recursos",
+        "accent": "Espanha"
+      }
+    ]
   },
   "italian": {
     "YouTube": [
@@ -5540,8 +6700,7 @@
         "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_lqUkjeG6mS0XoCs7sNWY00UtTTa-teotT0ZwS7CBdAV6k=s900-c-k-c0x00ffffff-no-rj",
         "desc": "Noi siamo gli Slim Dogs, un gruppo di giovani professionisti nel campo degli audiovisivi.\nL'idea dei fondatori, Giovanni Santonocito e Matteo Bruno (aka Cane Secco su youtube), è quella di unire le esperienze lavorative e le capacità di più persone per la realizzazione di prodotti sempre innovativi e di qualità.\nIl nostro gruppo comprende film-maker, registi, musicisti, montatori, compositor FX, autori, operatori di macchina da presa, e altre figure del settore.",
         "tags": [
-          "Cinema",
-          "Audiovisual"
+          "Cinema"
         ],
         "beginnerFriendly": false,
         "subtitlesAvailable": false,
@@ -5675,7 +6834,7 @@
         "desc": "Percorsi di coaching, abitudini sane, benessere e morning routine per organizzare la tua quotidianità.",
         "tags": [
           "Saúde",
-          "Desenvolvimento Pessoal",
+          "Produtividade",
           "Vlog"
         ],
         "beginnerFriendly": false,
@@ -5733,7 +6892,7 @@
         "avatar": "https://yt3.googleusercontent.com/4LLpefxJmJjTy5kQJoPulHkk3xAzzTdJ_-vLmM_u0guRyLG_HpmMnc29pSjLmElDV-2__dAK2Q=s900-c-k-c0x00ffffff-no-rj",
         "desc": "Trasformiamo le curiosità in esperienze.\n\nPer collaborazioni o richieste commerciali: stellemrn@gmail.com \n\nIn elenco AGCOM",
         "tags": [
-          "Entretenimento",
+          "Cultura",
           "Humor",
           "Vlog"
         ],
@@ -5773,8 +6932,7 @@
         "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nWT2ApAgMWEEFsHPdlCm_iruPaaDDuP3LxrlxqLQZcXg=s900-c-k-c0x00ffffff-no-rj",
         "desc": "Tecnologia, futuro, mondo.\nin elenco AGCOM",
         "tags": [
-          "Tecnologia",
-          "Futurismo"
+          "Tecnologia"
         ],
         "beginnerFriendly": false,
         "subtitlesAvailable": false,
@@ -5834,7 +6992,7 @@
         "tags": [
           "Cinema",
           "Curiosidades",
-          "Cultura Geek"
+          "Cultura"
         ],
         "beginnerFriendly": false,
         "subtitlesAvailable": false,
@@ -7799,23 +8957,6 @@
         "tags": [
           "Drama",
           "Ficção Científica"
-        ],
-        "beginnerFriendly": false,
-        "subtitlesAvailable": true,
-        "subtitleTag": "Legendas [CC]",
-        "platform": "Netflix",
-        "originalLanguage": "portuguese",
-        "originalLanguageLabel": "Português"
-      },
-      {
-        "id": "girls_from_ipanema_portuguese",
-        "name": "Girls From Ipanema",
-        "url": "https://www.netflix.com/title/80216744",
-        "avatar": "https://static.tvmaze.com/uploads/images/original_untouched/189/472713.jpg",
-        "desc": "",
-        "tags": [
-          "Drama",
-          "Romance"
         ],
         "beginnerFriendly": false,
         "subtitlesAvailable": true,

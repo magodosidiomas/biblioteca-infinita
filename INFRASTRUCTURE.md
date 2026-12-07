@@ -34,21 +34,26 @@
 
 ---
 
-## 4. Pipeline de Build & Deploy Local
+## 4. Pipeline de Build, Commits Atômicos & Deploy Local
 
-Sempre que forem feitas mudanças no frontend ou dados:
+> **Regra Anti-Colisão (Conversas/PRs Paralelos):**
+> 1. **Nunca use `git add -A` sem auditar `git status -sb`.** Faça stage explícito apenas dos caminhos pertencentes ao commit/PR atual (`git add <arquivos>`).
+> 2. **Branches / PRs em paralelo:** Não rode `git checkout -b` no diretório raiz se outra conversa estiver trabalhando nele. Use **`git worktree`** (`git worktree add ../wt-<slug> -b feat/<slug>`) para isolar branches/PRs sem atropelar o working tree principal.
+> 3. **Gate de Qualidade Único:** Antes de qualquer commit de release ou deploy no Cloudflare Pages, garanta que nenhuma conversa paralela está no meio de edições parciais e valide `lint` + `build` (que já executa `validate:catalog`).
 
 ```bash
-# 1. Build da aplicação React
+# 1. Validar catálogo, lint e build de produção
+npm --prefix app run lint
 npm --prefix app run build
 
-# 2. Deploy para Cloudflare Pages
-npx wrangler pages deploy app/dist --project-name biblioteca-infinita --commit-dirty=true
+# 2. Stage explícito por escopo (evitar git add -A quando houver frentes paralelas)
+git status -sb
+git add <caminhos-do-escopo>
+git commit -m "feat/fix: <descrição atômica>"
+git push origin <branch-ou-main>
 
-# 3. Commit e push para o GitHub
-git add -A
-git commit -m "feat/fix: <descrição>"
-git push origin main
+# 3. Deploy para Cloudflare Pages (somente com working tree consistente e validado)
+npx wrangler pages deploy app/dist --project-name biblioteca-infinita --branch main --commit-dirty=true
 ```
 
 ---

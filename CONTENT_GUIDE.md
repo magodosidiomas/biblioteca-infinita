@@ -21,22 +21,26 @@ Estrutura de `content.json` por idioma (`english`, `german`, `french`, `spanish`
     "Professores": [ ... ],
     "Podcasts": [ ... ],
     "Séries": [ ... ],
-    "Recursos": [ ... ]
+    "Filmes": [ ... ],
+    "Recursos": [ ... ],
+    "Pronúncia": [ ... ]
   }
 }
 ```
 
 ---
 
-## 2. As 5 Categorias e Quando Usar Cada Uma
+## 2. As 7 Abas Canônicas e Quando Usar Cada Uma
 
 | Categoria (`content.json` ➔ `channels.ts`) | Propósito | Regras Específicas |
 | :--- | :--- | :--- |
 | **`YouTube` ➔ `youtube`** | **Imersão Nativa Pura.** Canais de nativos falando para nativos (ciência, vlogs, gastronomia, tecnologia, humor). | Suporta `beginnerFriendly` (`Iniciante`) e `subtitlesAvailable` (`Legendado`). Zero canais de aula. |
-| **`Professores` ➔ `professores`** | **Instrução & Ensino.** Canais que ensinam o idioma, gramática, pronúncia e dicas de estudo. | Não utiliza a flag `Iniciante` (categoria própria). Suporta `subtitlesAvailable` (`Legendado`). |
+| **`Professores` ➔ `professores`** | **Instrução & Ensino.** Canais que ensinam o idioma, gramática e dicas de estudo. | Não utiliza a flag `Iniciante` (categoria própria). Suporta `subtitlesAvailable` (`Legendado`). |
 | **`Podcasts` ➔ `podcasts`** | **Áudio & Escuta.** Podcasts nativos ou adaptados (Spotify / Apple Podcasts / RSS). | Suporta `beginnerFriendly`, `transcriptUrl` (badge clicável `Transcrição`) e `avgDuration` (`Episódios de ~30 min`). |
-| **`Séries` ➔ `series`** | **Séries & Filmes.** Produções audiovisuais para imersão. | Em expansão futura. |
-| **`Recursos` ➔ `sites`** | **Sites, Leituras & Ferramentas.** Portais de notícias, leituras graduadas e comunidades. | Em expansão futura. |
+| **`Séries` ➔ `series`** | **Séries.** Produções seriadas em formato pôster vertical `2:3`. | Sem sinopse no card; detecta `platform`, `originalLanguage` (`Original em ...`) e `Legendado [CC]`. |
+| **`Filmes` ➔ `movies`** | **Filmes.** Longas-metragens em aba própria com pôster vertical `2:3`. | Mesma arquitetura visual e metadados de `Séries`. |
+| **`Recursos` ➔ `sites`** | **Sites, Leituras & Ferramentas.** Jornais, leituras graduadas, ferramentas e comunidades (exibido na aba **`Sites`**). | Metadados oficiais (`og:title`, `og:description`, ícone/favicon em alta resolução). |
+| **`Pronúncia` ➔ `pronuncia`** | **Fonética, IPA, Entonação & Shadowing.** Vídeos 16:9 e guias/sites/apps. | Aceita links de vídeo individuais do YouTube (`Vídeos`) e artigos/sites/apps (`Guias & Recursos`). |
 
 ---
 
@@ -44,9 +48,9 @@ Estrutura de `content.json` por idioma (`english`, `german`, `french`, `spanish`
 
 ### Método 1: Painel Admin Visual (`http://localhost:5173/admin`)
 1. Clique em **`+ Novo conteúdo`** no topo do Admin.
-2. Cole o link do canal do YouTube ou podcast do Spotify.
-3. O sistema raspa título, descrição oficial verbatim e avatar, audita legendas CC nos últimos 10 vídeos (ou duração média via RSS para podcasts), verifica duplicatas e exibe o **Preview do Card 4A ao vivo** à direita.
-4. Ajuste formato (`YouTube`, `Podcast`, `Professor`), opções (`Iniciante`, `Legendado`, `Não-nativo`) e tags canônicas.
+2. Cole o link do canal do YouTube, vídeo de pronúncia, podcast do Spotify/Apple, série/filme ou site.
+3. O sistema raspa título, descrição oficial verbatim e avatar/pôster `2:3`, audita legendas CC nos últimos 10 vídeos (ou duração média via RSS para podcasts), verifica duplicatas e exibe o **Preview ao vivo** à direita.
+4. Ajuste formato (`YouTube`, `Professor`, `Podcast`, `Série`, `Filme`, `Site`, `Pronúncia`), opções (`Iniciante`, `Legendado`, idioma original) e tags canônicas.
 5. Pressione `Ctrl + Enter` (ou clique em **Salvar conteúdo**).
 6. Para editar um item existente, passe o mouse sobre o card na aba **Conteúdos** e clique em **Editar** para abrir o drawer lateral.
 

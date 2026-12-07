@@ -36,6 +36,7 @@ O catálogo separa claramente conteúdos de **imersão nativa autêntica** de co
   - `avgDuration` (opcional, exclusivo para `Podcasts`: duração média dos episódios extraída via RSS, ex: `~30 min`).
   - `platform` (exclusivo para `Séries` e `Filmes`: plataforma de streaming inferida automaticamente do link).
   - `originalLanguage` e `originalLanguageLabel` (exclusivos para `Séries` e `Filmes`: detectados automaticamente via APIs públicas TVMaze / iTunes Search + JSON-LD; se diferente do idioma da aba atual, sinaliza automaticamente `Dublado` + `Original em [Idioma]`).
+  - `accent` (opcional, armazenado nos dados para uso futuro sem exibição atual nos cards — ex.: `Espanha`, `México`, `Argentina`, `Colômbia`, `Latino-americano`, `Múltiplos` nos conteúdos nativos de Espanhol).
   - `tags` / `topics` (temas atômicos canônicos validados via `app/src/constants/tags.ts`).
 
 ---
@@ -51,3 +52,11 @@ O catálogo separa claramente conteúdos de **imersão nativa autêntica** de co
 - **Smart Auto-hide no Scroll:** Em viewports mobile (`< 768px`), o conjunto unificado do topo (Header + FilterBar) desliza suavemente para fora (`-translate-y-full`) ao rolar para baixo, liberando 100% da altura da tela para os cards. Qualquer toque de rolagem para cima reexibe o topo imediatamente. Permanece sempre fixo quando o campo de busca estiver focado.
 - **Linha Única de Filtros Rápidos:** No mobile, os controles de filtro e ordenação não quebram em múltiplas linhas verticais. Ficam alinhados em uma linha única horizontal com rolagem por toque suave (`overflow-x-auto no-scrollbar`), trazendo o gatilho de **Categorias** na primeiríssima posição.
 - **Bottom Sheet de Categorias (Drawer Inferior):** Em telas mobile, o filtro de categorias abre um drawer tátil inferior com busca dedicada, área de tópicos ativos para desmarcar em 1 toque, espaçamento arejado de 4px entre itens, ausência de caixas ou dividers pesados, ação de "Limpar" contextual e botão "Ver resultados". No desktop, o combobox flutuante permanece ativo.
+
+---
+
+## 6. Arquitetura do Ecossistema (Suite Conectada)
+
+* **Codebase Independente:** A `Biblioteca Infinita` mantém repositório, catálogo estático (`content.json`) e deploy isolados (`biblioteca-infinita.pages.dev` / futuro subdomínio `biblioteca.seudominio.com`), sem fusão com o código do `Language Reader`, `Imerso` ou `Manual/Mentoria`.
+* **Mesma Identidade Visual:** Compartilha com o restante da suíte a paleta Linear Dark (`#09090b` / `#111114` / `#27272a`), acento roxo sóbrio e bandeiras SVG `3:2`.
+* **App Switcher & Ponte via URL:** Menu discreto no topo ([`AppSwitcher.tsx`](app/src/components/AppSwitcher.tsx) com popover no desktop e bottom sheet no mobile) já implementado para alternar para o `Leitor de idiomas` (`language-reader.pages.dev`) e `Imerso` (`imerso.pages.dev`), além de ponte contextual planejada (*"Abrir no Leitor"*) em conteúdos compatíveis via parâmetro de URL (`?import=...`).
