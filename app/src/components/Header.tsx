@@ -1,5 +1,6 @@
 import React from 'react';
 import { ExternalLink } from 'lucide-react';
+import { AppSwitcher } from './AppSwitcher';
 import { LanguageDrawer } from './LanguageDrawer';
 import { FlagIcon } from './FlagIcon';
 import type { MediaCategory } from '../types/content';
@@ -85,7 +86,8 @@ export const Header: React.FC<HeaderProps> = ({
             </span>
           </a>
 
-          <div className="relative" ref={dropdownRef}>
+          <div className="flex items-center gap-2">
+            <div className="relative" ref={dropdownRef}>
             <button
               type="button"
               onClick={handleLangButtonClick}
@@ -160,6 +162,9 @@ export const Header: React.FC<HeaderProps> = ({
                 )}
               </div>
             )}
+            </div>
+
+            <AppSwitcher onOpen={() => setLangOpen(false)} />
           </div>
         </div>
       </div>
